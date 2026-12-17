@@ -1,7 +1,7 @@
-# EP02 — Home-Based Cloud Kitchen (plan, awaiting approval)
+# EP02 — Home-Based Cloud Kitchen (approved plan)
 
 Voice: Speechify "Murugan" (speechify:simba-3.5), 12 paragraphs, all transcripts verified against the script.
-Speech measured: 88.6 s (silence trimmed). Proposed: tempo ×1.10, 0.45 s gaps, 3 s tail → ≈ 89 s total.
+Speech measured: 88.6 s (silence trimmed). Approved: tempo ×1.10, 0.45 s gaps, 3 s tail → ≈ 89 s total.
 
 | # | Time (≈) | Voice | Visual |
 |---|---|---|---|
