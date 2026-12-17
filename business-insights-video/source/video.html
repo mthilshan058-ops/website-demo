@@ -459,28 +459,28 @@ for(let i=1;i<8;i++)SFX.push({t:S[i]-.3,n:'whoosh'});
 const scenesFn=[
 // 1 street
 (L,D)=>{const g=sets.street;g.visible=true;setEnv('#9fd8f0',25,70,1.0,2.8,V(6,12,8));
-  const p=io(prog(L,0,6.6));
+  const p=io(prog(L,0,6.0));
   look(V(lerp(9,-.9,p),lerp(7,2.4,p),lerp(15,6.0,p)).add(sway(L)),V(lerp(0,.6,p),lerp(1.4,1.75,p),lerp(0,.8,p)));
   g.userData.tuk.position.x=lerp(-16,16,prog(L,0,4.5));g.userData.tuk.position.z=6.0;
   g.userData.tuk2.position.x=lerp(16,-16,prog(L,1.5,6.5));
-  const lady=g.userData.lady;const w=prog(L,0,3.2);lady.position.set(lerp(5.0,2.15,eo(w)),.0,2.0);lady.rotation.y=w<1?-Math.PI/2+.2:lerp(-1.2,-2.2,eo(prog(L,3.2,3.8)));
+  const lady=g.userData.lady;const w=prog(L,0,3.0);lady.position.set(lerp(5.0,2.15,eo(w)),.0,2.0);lady.rotation.y=w<1?-Math.PI/2+.2:lerp(-1.2,-2.2,eo(prog(L,3.0,3.6)));
   lady.position.y=w<1?Math.abs(Math.sin(L*9))*.05:0;
-  lady.userData.armL.rotation.x=w<1?Math.sin(L*9)*.4:0;lady.userData.armR.rotation.x=w<1?-Math.sin(L*9)*.4:-eo(prog(L,5.8,6.5))*1.2;
-  const shop=g.userData.shop;shop.rotation.y=.25;const ar=eo(prog(L,3.8,4.6));shop.userData.armR.rotation.x=-ar*1.5;shop.userData.armR.rotation.z=.12;
+  lady.userData.armL.rotation.x=w<1?Math.sin(L*9)*.4:0;lady.userData.armR.rotation.x=w<1?-Math.sin(L*9)*.4:-eo(prog(L,4.8,5.5))*1.2;
+  const shop=g.userData.shop;shop.rotation.y=.25;const ar=eo(prog(L,2.8,3.6));shop.userData.armR.rotation.x=-ar*1.5;shop.userData.armR.rotation.z=.12;
   shop.userData.head.rotation.y=Math.sin(L*1.5)*.1+.2;
   g.userData.kade.userData.hang.forEach((h,i)=>{h.rotation.z=Math.sin(L*2+i)*.06});
-  const hp=new THREE.Vector3();g.userData.held.getWorldPosition(hp);hp.y+=.4;tagAt('tag100',hp,prog(L,5.2,5.6),0,0);
+  const hp=new THREE.Vector3();g.userData.held.getWorldPosition(hp);hp.y+=.4;tagAt('tag100',hp,prog(L,3.9,4.3),0,0);
   sh('hook',eo(prog(L,.2,.7)),`scale(${eb(prog(L,.2,.7))})`);sh('wm',prog(L,.2,.8));},
 // 2 market
 (L,D)=>{const g=sets.market;g.visible=true;setEnv('#f3f5f8',18,40,1.4,1.6,V(3,10,6));
-  const p=io(prog(L,0,4.8));
+  const p=io(prog(L,0,4.4));
   look(V(lerp(.4,.1,p),lerp(2.2,1.95,p),lerp(9.5,4.9,p)).add(sway(L,.02)),V(0,lerp(1.6,1.45,p),-.2));
   const lady=g.userData.lady;lady.userData.head.rotation.y=Math.sin(L)*.2;lady.userData.armR.rotation.x=-eo(prog(L,2.6,3.3))*1.1;
-  const hp=new THREE.Vector3();g.userData.hero.getWorldPosition(hp);hp.y+=.62;tagAt('tag200',hp,prog(L,3.0,3.4));
-  const c=prog(L,5.0,5.45);sh('dim',c*.55);
-  const cl=eo(c),cr=eo(prog(L,5.15,5.6));
+  const hp=new THREE.Vector3();g.userData.hero.getWorldPosition(hp);hp.y+=.62;tagAt('tag200',hp,prog(L,2.7,3.1));
+  const c=prog(L,4.4,4.85);sh('dim',c*.55);
+  const cl=eo(c),cr=eo(prog(L,4.55,5.0));
   UI('cmpL').style.transform=`translateX(${(1-cl)*-600}px) rotate(${(1-cl)*-10}deg)`;UI('cmpR').style.transform=`translateX(${(1-cr)*600}px) rotate(${(1-cr)*10}deg)`;
-  sh('cmp',c>0?1:0);const q=prog(L,5.5,5.9);sh('qm',q>0?1:0,`scale(${eb(q)}) rotate(${Math.sin(L*6)*8*q}deg)`);
+  sh('cmp',c>0?1:0);const q=prog(L,4.9,5.3);sh('qm',q>0?1:0,`scale(${eb(q)}) rotate(${Math.sin(L*6)*8*q}deg)`);
   if(c>0){sh('tag200',0);}
   sh('hook',1-prog(L,1.2,1.6));sh('wm',1);},
 // 3 packaging
@@ -489,14 +489,14 @@ const scenesFn=[
   const ang=lerp(-.45,.35,io(prog(L,0,D)));const R=lerp(6.4,5.0,io(prog(L,0,D)));
   look(V(Math.sin(ang)*R,lerp(2.6,2.0,prog(L,0,D)),Math.cos(ang)*R),V(0,1.25,0));
   g.userData.turn.rotation.y=ang+Math.PI*4*io(prog(L,.2,D-.6));
-  const tp=io(prog(L,2.6,5.0));const y=lerp(.4,2.3,tp);
+  const tp=io(prog(L,2.2,4.8));const y=lerp(.4,2.3,tp);
   g.userData.cp1.constant=-y;g.userData.cp1.normal.set(0,1,0);g.userData.cp1.constant=-y; // keep above y
   g.userData.cp2.normal.set(0,-1,0);g.userData.cp2.constant=y; // keep below y
   g.userData.scan.position.y=y;g.userData.scan.visible=tp>0&&tp<1;g.userData.scan.scale.setScalar(1+Math.sin(L*10)*.03);
   g.userData.prem.userData.front.map=brandTex;drawLabel(brandTex.userData.ctx,512,744,0);brandTex.needsUpdate=true;
-  const pop=prog(L,5.0,5.6);const sc=1.1*(1+Math.sin(pop*Math.PI)*.08);g.userData.prem.scale.setScalar(sc);
+  const pop=prog(L,4.8,5.4);const sc=1.1*(1+Math.sin(pop*Math.PI)*.08);g.userData.prem.scale.setScalar(sc);
   g.userData.prem.position.y=.82+Math.sin(L*2)*.03;g.userData.plain.position.y=.72+Math.sin(L*2)*.03;
-  const sp=g.userData.spark;const so=Math.sin(prog(L,2.4,5.8)*Math.PI);sp.pts.material.opacity=so;
+  const sp=g.userData.spark;const so=Math.sin(prog(L,2.0,5.6)*Math.PI);sp.pts.material.opacity=so;
   sp.seeds.forEach((s,i)=>{const a=s[0]+L*(1+s[3]);const rr=.7+s[3]*.8;sp.arr[i*3]=Math.cos(a)*rr;sp.arr[i*3+1]=.5+((s[1]+L*.5*s[2])%2.2);sp.arr[i*3+2]=Math.sin(a)*rr;});sp.pts.geometry.attributes.position.needsUpdate=true;
   g.userData.sw.forEach(s=>s.visible=false);
   keyword(L,'01','PACKAGING');sh('wm',1);},
@@ -507,12 +507,12 @@ const scenesFn=[
   const p=io(prog(L,0,D));look(V(lerp(-.5,.3,p),lerp(1.9,1.75,p),lerp(4.6,3.7,p)),V(0,1.6,0));
   g.userData.turn.rotation.y=Math.atan2(camera.position.x,camera.position.z)+Math.sin(L*1.2)*.06;
   g.userData.prem.scale.setScalar(1.1);g.userData.prem.position.y=.82+Math.sin(L*2)*.03;
-  const bp=prog(L,1.2,6.4);drawLabel(brandTex.userData.ctx,512,744,bp);brandTex.needsUpdate=true;
+  const bp=prog(L,1.0,6.2);drawLabel(brandTex.userData.ctx,512,744,bp);brandTex.needsUpdate=true;
   g.userData.spark.pts.material.opacity=.5;
   g.userData.sw.forEach((s,i)=>{s.visible=true;const a=L*.8+i*Math.PI/2;s.position.set(Math.cos(a)*1.6,1.4+Math.sin(a*1.3)*.4,Math.sin(a)*.8-.6);s.rotation.z=a;const k=eb(prog(L,.3+i*.15,.9+i*.15));s.scale.setScalar(Math.max(k,.001));});
   const wp=(x,y)=>{const v=V(x,y,.3);v.applyMatrix4(g.userData.turn.matrixWorld);return v;};g.userData.turn.updateMatrixWorld();
   // call-outs
-  const cpos=[[V(-.45,2.45,.5),'call1',2.76],[V(.45,1.85,.5),'call2',5.1],[V(-.4,1.0,.5),'call3',6.4]];
+  const cpos=[[V(-.45,2.45,.5),'call1',2.56],[V(.45,1.85,.5),'call2',4.9],[V(-.4,1.0,.5),'call3',6.2]];
   for(const [v,id,tt] of cpos){tagAt(id,v,prog(L,tt-.1,tt+.3));}
   keyword(L,'02','BRANDING');sh('wm',1);},
 // 5 quality
@@ -525,40 +525,40 @@ const scenesFn=[
   const ck=prog(L-last,0,.2)*(1-prog(L-last,.7,.9));tagAt('gateck',V(0,2.9,0),ck);
   const shop=g.userData.shop;shop.rotation.y=.35;const tu=eo(prog(L,2.2,2.8))*(1-eo(prog(L,6.6,7.2)));shop.userData.armR.rotation.x=-tu*1.9;shop.userData.head.rotation.y=Math.sin(L*1.2)*.25;
   shop.userData.armL.rotation.x=-.6;
-  for(const [id,tt] of[['bd1',3.0],['bd2',4.2],['bd3',5.4]]){const q=prog(L,tt,tt+.35);sh(id,q,`translateX(${(1-eo(q))*-900}px)`);}
+  for(const [id,tt] of[['bd1',4.1],['bd2',2.5],['bd3',5.1]]){const q=prog(L,tt,tt+.35);sh(id,q,`translateX(${(1-eo(q))*-900}px)`);}
   keyword(L,'03','QUALITY');sh('wm',1);},
 // 6 marketing
 (L,D)=>{const g=sets.map;g.visible=true;setEnv('#0B192C',0,0,.9,2.6,V(5,12,6));
-  const p1=io(prog(L,.3,4.6));const orb=L*.03;
+  const p1=io(prog(L,.2,3.6));const orb=L*.03;
   const from=V(lerp(.6,0,p1),lerp(1.6,10.8,p1),lerp(3.6,12.4,p1));const to=V(0,lerp(.7,.2,p1),lerp(.6,-.9,p1));
   from.applyAxisAngle(V(0,1,0),-orb*p1);look(from,to);
-  const shop=g.userData.shop;shop.userData.armR.rotation.x=-eo(prog(L,4.4,4.9))*2.6;shop.userData.armR.rotation.z=Math.sin(L*8)*.15*prog(L,4.4,4.9);
-  const tm=[[4.5,5.3],[5.8,6.6],[7.8,8.6]];
+  const shop=g.userData.shop;shop.userData.armR.rotation.x=-eo(prog(L,3.3,3.8))*2.6;shop.userData.armR.rotation.z=Math.sin(L*8)*.15*prog(L,3.3,3.8);
+  const tm=[[3.6,4.4],[4.55,5.35],[5.85,6.65]];
   g.userData.arcs.forEach((a,i)=>{const pr=io(prog(L,tm[i][0],tm[i][1]));const n=Math.floor(pr*a.userData.total/6)*6;a.geometry.setDrawRange(0,n);
     a.userData.mini.forEach((m,j)=>{const u=((L-tm[i][1])*.45+j/3)%1;m.visible=L>tm[i][1];m.position.copy(a.userData.cv.getPoint(clamp(u)));m.position.y+=.1;m.rotation.y=L*2;});});
   const ids=['pl1','pl2','pl3'];const dk=['sm','ph1','ph2'];
   ids.forEach((id,i)=>{const v=g.userData.dest[dk[i]].clone();v.y+=i==0?.1:.0;tagAt(id,v,prog(L,tm[i][1]-.2,tm[i][1]+.2),0,i==1?-40:-10);});
-  const cart=(L>9.1?1:0)+(L>9.9?1:0)+(L>10.7?1:0);const press=(L>8.8&&L<9.3)||(L>9.6&&L<10.1)||(L>10.4&&L<10.9);
+  const cart=(L>7.2?1:0)+(L>8.0?1:0)+(L>8.8?1:0);const press=(L>6.9&&L<7.4)||(L>7.7&&L<8.2)||(L>8.5&&L<9.0);
   const t1=g.userData.ph1.userData.tex;drawShop(t1.userData.ctx,400,720,{cart,press});t1.needsUpdate=true;
-  const t2=g.userData.ph2.userData.tex;drawChat(t2.userData.ctx,400,720,{n:(L>9.0?1:0)+(L>9.8?1:0)+(L>10.6?1:0)});t2.needsUpdate=true;
+  const t2=g.userData.ph2.userData.tex;drawChat(t2.userData.ctx,400,720,{n:(L>7.1?1:0)+(L>7.9?1:0)+(L>8.7?1:0)});t2.needsUpdate=true;
   const tk=g.userData.tuk;const a=-L*.55+1;tk.position.set(Math.cos(a)*4.6,.28,Math.sin(a)*4.6);tk.rotation.y=-a+Math.PI;
   g.userData.ppl.forEach((pp,i)=>{pp.position.y=.25+Math.abs(Math.sin(L*4+i))*.04*(L>tm[Math.min(2,Math.floor(i/2))][1]?1:0);pp.userData.armR.rotation.x=L>tm[Math.min(2,Math.floor(i/2))][1]+.3?-2.4-Math.sin(L*7+i)*.3:0;});
-  keyword(L,'04','MARKETING');{const f=1-prog(L,4.0,4.5);UI('kw').style.opacity=Math.min(+UI('kw').style.opacity,f);}const kf=1-prog(L,4.3,4.6)*0;sh('wm',1);},
+  keyword(L,'04','MARKETING');{const f=1-prog(L,3.0,3.5);UI('kw').style.opacity=Math.min(+UI('kw').style.opacity,f);}const kf=1-prog(L,4.3,4.6)*0;sh('wm',1);},
 // 7 value addition
 (L,D)=>{const g=sets.studio;g.visible=true;setEnv('#0B192C',0,0,.7,2.4,V(4,10,7));rim.intensity=30;
   g.userData.pod.visible=false;g.userData.s7.visible=true;g.userData.scan.visible=false;g.userData.sw.forEach(s=>s.visible=false);g.userData.spark.pts.material.opacity=0;
-  const pA=io(prog(L,.0,4.6)),pB=io(prog(L,4.6,9.3)),pC=io(prog(L,9.6,11.2));
+  const pA=io(prog(L,.0,3.8)),pB=io(prog(L,3.8,7.6)),pC=io(prog(L,8.0,9.6));
   let from=V(lerp(-3.6,-2.2,pA),1.9,lerp(4.4,3.8,pA)),to=V(-2.6,1.0,0);
-  if(L>4.6){from=V(lerp(-2.2,1.9,pB),lerp(1.9,2.3,pB),lerp(3.8,5.2,pB));to=V(lerp(-2.6,1.2,pB),lerp(1.0,1.0,pB),0);}
-  if(L>9.6){from=V(lerp(1.9,0,pC),lerp(2.3,1.2,pC),lerp(5.2,10.5,pC));to=V(lerp(1.2,0,pC),lerp(1.0,1.6,pC),0);}
+  if(L>3.8){from=V(lerp(-2.2,1.9,pB),lerp(1.9,2.3,pB),lerp(3.8,5.2,pB));to=V(lerp(-2.6,1.2,pB),lerp(1.0,1.0,pB),0);}
+  if(L>8.0){from=V(lerp(1.9,0,pC),lerp(2.3,1.2,pC),lerp(5.2,10.5,pC));to=V(lerp(1.2,0,pC),lerp(1.0,1.6,pC),0);}
   look(from.add(sway(L,.02)),to);
   g.userData.pl7.rotation.y=Math.sin(L)*.3;g.userData.pr7.rotation.y=Math.sin(L*.8)*.25-.2;g.userData.pr7.position.y=1.2+Math.sin(L*2)*.05;
-  g.userData.steps.forEach((b,i)=>{const q=prog(L,5.6+i*.7,6.0+i*.7);b.visible=q>0;b.scale.setScalar(Math.max(.001,eb(q)));b.position.y=.25+i*.32;b.position.y+=(1-eo(q))*2;});
-  const v1=V(-2.6,1.75,0),v2=V(2.6,2.2,0);tagAt('tag100',v1,prog(L,.8,1.2)*(1-prog(L,9.4,9.7)));tagAt('tag200',v2,prog(L,8.5,8.9)*(1-prog(L,9.4,9.7)));
-  const shp=g.userData.shop7;const cel=prog(L,10.2,10.6);shp.userData.armR.rotation.z=-cel*2.6;shp.userData.armL.rotation.z=cel*2.6;shp.position.y=Math.abs(Math.sin(L*6))*.12*cel;
-  const cf=g.userData.conf;cf.conf.visible=L>10.1;const m=new THREE.Object3D();const tt=L-10.1;
+  g.userData.steps.forEach((b,i)=>{const q=prog(L,4.6+i*.6,5.0+i*.6);b.visible=q>0;b.scale.setScalar(Math.max(.001,eb(q)));b.position.y=.25+i*.32;b.position.y+=(1-eo(q))*2;});
+  const v1=V(-2.6,1.75,0),v2=V(2.6,2.2,0);tagAt('tag100',v1,prog(L,.8,1.2)*(1-prog(L,7.6,7.9)));tagAt('tag200',v2,prog(L,6.9,7.3)*(1-prog(L,7.6,7.9)));
+  const shp=g.userData.shop7;const cel=prog(L,8.6,9.0);shp.userData.armR.rotation.z=-cel*2.6;shp.userData.armL.rotation.z=cel*2.6;shp.position.y=Math.abs(Math.sin(L*6))*.12*cel;
+  const cf=g.userData.conf;cf.conf.visible=L>8.5;const m=new THREE.Object3D();const tt=L-8.5;
   cf.cs.forEach((s,i)=>{m.position.set(s[0]+Math.sin(tt*2+s[3])*.3,6-((tt*s[5]*1.6+s[1])%7),s[2]);m.rotation.set(s[3]+tt*3,s[4]+tt*2,0);m.updateMatrix();cf.conf.setMatrixAt(i,m.matrix);});cf.conf.instanceMatrix.needsUpdate=true;
-  const vq=prog(L,10.2,10.65);sh('va',vq>0?1:0,`scale(${eb(vq)*1})`);sh('rays',vq*.9,`rotate(${L*12}deg)`);sh('dim',vq*.25);
+  const vq=prog(L,8.6,9.05);sh('va',vq>0?1:0,`scale(${eb(vq)*1})`);sh('rays',vq*.9,`rotate(${L*12}deg)`);sh('dim',vq*.25);
   sh('wm',1);},
 // 8 CTA
 (L,D)=>{const g=sets.cta;g.visible=true;setEnv('#0B192C',6,14,.8,2.0,V(3,6,8));
@@ -567,25 +567,25 @@ const scenesFn=[
   sh('cta',1);
   const a=eb(prog(L,.2,.8));UI('por').style.transform=`scale(${Math.max(.001,a)})`;UI('por').style.opacity=prog(L,.2,.4);
   [['c1',.8],['cl',1.2],['c2',1.4],['c3',1.8],['c4',2.3]].forEach(([id,tt])=>{const q=eo(prog(L,tt,tt+.5));UI(id).style.opacity=q;UI(id).style.transform=id==='cl'?`scaleX(${q})`:`translateY(${(1-q)*40}px)`;});
-  const fb=UI('fb');const fq=prog(L,2.8,3.2);const press=prog(L,9.4,9.55)*(1-prog(L,9.55,9.75));const done=L>9.6;
+  const fb=UI('fb');const fq=prog(L,2.8,3.2);const press=prog(L,8.75,8.9)*(1-prog(L,8.9,9.1));const done=L>8.95;
   fb.style.opacity=fq;fb.style.transform=`scale(${eb(fq)*(1+Math.sin(L*5)*.03*(done?0:1))*(1-press*.12)})`;
   fb.textContent=done?'✓ Following':'+ Follow';fb.style.background=done?'#FFC94A':'#fff';
-  const hd=UI('hand');const hq=prog(L,8.7,9.3)*(1-prog(L,10.4,10.8));hd.style.opacity=hq;hd.style.transform=`translate(${lerp(900,560,eo(prog(L,8.7,9.3)))}px,${lerp(1480,1285,eo(prog(L,8.7,9.3)))+press*20}px)`;
+  const hd=UI('hand');const hq=prog(L,8.0,8.6)*(1-prog(L,9.7,10.1));hd.style.opacity=hq;hd.style.transform=`translate(${lerp(900,560,eo(prog(L,8.0,8.6)))}px,${lerp(1480,1285,eo(prog(L,8.0,8.6)))+press*20}px)`;
   UI('por').style.boxShadow=`0 0 0 ${10+Math.sin(L*3)*4}px #FFC94A,0 30px 80px rgba(0,0,0,.6)`;
 },
 ];
 // sfx
 const s=S;
-SFX.push({t:s[0]+5.2,n:'pop'},{t:s[1]+3.0,n:'pop'},{t:s[1]+3.1,n:'cash'},{t:s[1]+5.0,n:'swoosh2'},{t:s[1]+5.5,n:'boing'},
- {t:s[2]+.25,n:'hit'},{t:s[2]+2.6,n:'shimmer'},{t:s[2]+5.0,n:'ding'},
- {t:s[3]+.25,n:'hit'},{t:s[3]+2.76,n:'ding'},{t:s[3]+5.1,n:'pop'},{t:s[3]+6.4,n:'ding'},
+SFX.push({t:s[0]+3.9,n:'pop'},{t:s[1]+2.7,n:'pop'},{t:s[1]+2.8,n:'cash'},{t:s[1]+4.4,n:'swoosh2'},{t:s[1]+4.9,n:'boing'},
+ {t:s[2]+.25,n:'hit'},{t:s[2]+2.2,n:'shimmer'},{t:s[2]+4.8,n:'ding'},
+ {t:s[3]+.25,n:'hit'},{t:s[3]+2.56,n:'ding'},{t:s[3]+4.9,n:'pop'},{t:s[3]+6.2,n:'ding'},
  {t:s[4]+.25,n:'hit'});
 for(let k=0;k<5;k++)SFX.push({t:s[4]+.78+k*1.5556,n:'beep'});
-SFX.push({t:s[4]+3.0,n:'tick'},{t:s[4]+4.2,n:'tick'},{t:s[4]+5.4,n:'tick'});
-SFX.push({t:s[5]+.25,n:'hit'},{t:s[5]+5.1,n:'notif'},{t:s[5]+6.4,n:'notif'},{t:s[5]+8.4,n:'notif'},{t:s[5]+9.0,n:'msg'},{t:s[5]+9.8,n:'msg'},{t:s[5]+10.6,n:'msg'},{t:s[5]+9.1,n:'click'},{t:s[5]+9.9,n:'click'},{t:s[5]+10.7,n:'click'});
-SFX.push({t:s[6]+.8,n:'pop'});for(let i=0;i<4;i++)SFX.push({t:s[6]+5.6+i*.7,n:'step'+i});
-SFX.push({t:s[6]+8.5,n:'cash'},{t:s[6]+8.6,n:'riser'},{t:s[6]+10.2,n:'impact'},{t:s[6]+10.2,n:'cheer'});
-SFX.push({t:s[7]+.2,n:'shimmer'},{t:s[7]+.8,n:'hit'},{t:s[7]+2.8,n:'pop'},{t:s[7]+9.45,n:'click'},{t:s[7]+9.6,n:'ding'});
+SFX.push({t:s[4]+2.5,n:'tick'},{t:s[4]+4.1,n:'tick'},{t:s[4]+5.1,n:'tick'});
+SFX.push({t:s[5]+.25,n:'hit'},{t:s[5]+4.2,n:'notif'},{t:s[5]+5.15,n:'notif'},{t:s[5]+6.45,n:'notif'},{t:s[5]+7.1,n:'msg'},{t:s[5]+7.9,n:'msg'},{t:s[5]+8.7,n:'msg'},{t:s[5]+7.2,n:'click'},{t:s[5]+8.0,n:'click'},{t:s[5]+8.8,n:'click'});
+SFX.push({t:s[6]+.8,n:'pop'});for(let i=0;i<4;i++)SFX.push({t:s[6]+4.6+i*.6,n:'step'+i});
+SFX.push({t:s[6]+6.9,n:'cash'},{t:s[6]+7.0,n:'riser'},{t:s[6]+8.6,n:'impact'},{t:s[6]+8.6,n:'cheer'});
+SFX.push({t:s[7]+.2,n:'shimmer'},{t:s[7]+.8,n:'hit'},{t:s[7]+2.8,n:'pop'},{t:s[7]+8.8,n:'click'},{t:s[7]+8.95,n:'ding'});
 
 function subFor(t){for(const c of TL.subs)if(t>=c.a&&t<c.b)return c;return null;}
 let lastSub=null;
