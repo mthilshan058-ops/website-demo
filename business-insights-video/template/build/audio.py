@@ -1,5 +1,6 @@
 import numpy as np, json, subprocess, wave
-S='/tmp/claude-0/s/757181696730/scratchpad'
+import os
+S=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SR=44100
 TL=json.load(open(f'{S}/build/timeline.json')); SFX=json.load(open(f'{S}/build/sfx.json'))
 T=TL['total']; N=int(T*SR)+SR

@@ -6,7 +6,7 @@ const fs=require('fs');
   const browser=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
   const page=await browser.newPage({viewport:{width:1080,height:1920},deviceScaleFactor:1});
   page.on('console',m=>console.log('console:',m.text()));page.on('pageerror',e=>console.log('PAGEERR',e.message));
-  await page.goto('http://127.0.0.1:8765/video.html');
+  await page.goto('http://127.0.0.1:'+(process.env.PORT||8765)+'/video.html');
   await page.waitForFunction(()=>window.READY===true,null,{timeout:120000});
   const total=await page.evaluate(()=>window.TOTAL);
   fs.writeFileSync('build/sfx.json',JSON.stringify(await page.evaluate(()=>window.SFX)));

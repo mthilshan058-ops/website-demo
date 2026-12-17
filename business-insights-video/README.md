@@ -1,13 +1,9 @@
-# Business Insights – ஒரே பொருள், இரண்டு விலைகள். ஏன்?
+# Business Insights: Tamil Business Reel Series
 
-**Latest: `BusinessInsights_SamePackTwoPrices_v3.mp4`** (68.1 s). It is v2 with the narration redone in the Speechify "Murugan" voice, the same voice as the Watalappan reel. v1 and v2 are kept for comparison.
+| Episode | Topic | Final video |
+|---|---|---|
+| 01 | ஒரே பொருள், இரண்டு விலைகள். ஏன்? (Value Addition) | `episodes/01-same-product-two-prices/BusinessInsights_EP01_SameProductTwoPrices_FINAL.mp4` |
 
-- `BusinessInsights_SamePackTwoPrices.mp4`: 1080×1920, 9:16, 30 fps, 70.6 s, H.264 + AAC, loudness −14 LUFS (made for Reels, TikTok and Shorts)
-- `BusinessInsights_SamePackTwoPrices.ta.srt`: the Tamil subtitles as a separate file, for platforms that accept caption files
-
-## Re-rendering (for example, with the presenter photo)
-1. Put the photo at `source/assets/portrait.jpg`. A square crop with the face centred works best.
-2. In `source/`, run `npm i three @fontsource/noto-sans-tamil @fontsource/poppins`, then start `python3 -m http.server 8765`.
-3. Run `python3 build/timeline.py`, then `node render.js full`, then `python3 build/audio.py`. Finally, mux `build/video_noaudio.mp4` with `build/mix.wav` using ffmpeg.
-
-(The paths in `audio.py` and `timeline.py` point to the original working folder. Change the `S=` line first.)
+- **House style for every episode:** [`SERIES_GUIDE.md`](SERIES_GUIDE.md)
+- **Production template:** `template/` (run `npm i`, then follow the "How to make a new episode" section of the guide)
+- Episode 01 is the **reference**. Its earlier drafts (v1, v2) and the voice comparison samples are in `episodes/01-…/drafts` and `episodes/01-…/voice-samples`.

@@ -1,6 +1,7 @@
 import json, subprocess, numpy as np
-S='/tmp/claude-0/s/757181696730/scratchpad'
-TEMPO=1.0; VOD='vo3'
+import os
+S=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TEMPO=1.0; VOD='vo'
 durs=[float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f'{S}/{VOD}/seg{i}.wav']).decode())/TEMPO for i in range(1,9)]
 # (start,end) in original seg seconds; None=end
 subs_raw={
