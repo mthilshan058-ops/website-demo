@@ -23,7 +23,7 @@ def add(buf,x,t,g=1.0,pan=0.0):
 mus=np.zeros((N,2))
 bpm=104; beat=60/bpm; bar=4*beat
 prog=[[48,52,55,60],[43,47,50,55],[45,48,52,57],[41,45,48,53]] # C G Am F
-s7=TL['scenes'][6]; vaT=s7+9.0
+s7=TL['scenes'][6]; vaT=s7+10.2
 nbars=int(T/bar)+1
 for b in range(nbars):
     t0=b*bar; ch=prog[b%4]
@@ -61,13 +61,13 @@ fo=int(2.0*SR); end=int((T)*SR); mus[end-fo:end]*=np.linspace(1,0,fo)[:,None]; m
 # ---------------- VO
 vo=np.zeros((N,2)); voenv=np.zeros(N)
 for i,seg in enumerate(TL['vo'],1):
-    raw=subprocess.check_output(['ffmpeg','-v','error','-i',f'{S}/vo/seg{i}.wav','-af',f'atempo={TL["tempo"]},highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=80','-ar',str(SR),'-ac','1','-f','f32le','-'])
+    raw=subprocess.check_output(['ffmpeg','-v','error','-i',f'{S}/{TL["vodir"]}/seg{i}.wav','-af',f'atempo={TL["tempo"]},highpass=f=75,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3500:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=2','-ar',str(SR),'-ac','1','-f','f32le','-'])
     x=np.frombuffer(raw,np.float32).astype(np.float64)
     add(vo,x,seg['start'],1.0)
     a=int(seg['start']*SR); voenv[a:a+len(x)]=1
 # duck envelope smoothing
 k=int(.25*SR); ker=np.ones(k)/k; duck=np.convolve(voenv,ker,'same')
-mgain=0.62-0.42*duck
+mgain=0.48-0.36*duck
 mus*=mgain[:,None]
 # ---------------- SFX
 sfx=np.zeros((N,2))

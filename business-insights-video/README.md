@@ -1,5 +1,7 @@
 # Business Insights – ஒரே பொருள், இரண்டு விலைகள். ஏன்?
 
+**Latest: `BusinessInsights_SamePackTwoPrices_v2.mp4`** (73.5 s). It adds the podcast-style narration, the presenter card in the bottom-right corner and the new Facebook-page call to action. Version 1 is kept for comparison.
+
 - `BusinessInsights_SamePackTwoPrices.mp4`: 1080×1920, 9:16, 30 fps, 70.6 s, H.264 + AAC, loudness −14 LUFS (made for Reels, TikTok and Shorts)
 - `BusinessInsights_SamePackTwoPrices.ta.srt`: the Tamil subtitles as a separate file, for platforms that accept caption files
 

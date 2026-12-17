@@ -19,8 +19,9 @@ html,body{margin:0;padding:0;background:#0B192C;width:1080px;height:1920px;overf
 #hook .box{display:inline-block;background:rgba(11,25,44,.88);border-radius:28px;padding:26px 40px 30px;box-shadow:0 12px 40px rgba(0,0,0,.35);border:3px solid rgba(255,255,255,.9)}
 #hook .l1{font:800 60px/1.35 Tamil,Pop}
 #hook .l2{font:800 88px/1.25 Tamil,Pop;color:#FFC94A}
-#sub{left:60px;right:60px;top:1430px;text-align:center}
-#sub .box{display:inline-block;background:rgba(11,25,44,.82);border-radius:22px;padding:18px 32px 22px;font:700 50px/1.45 Tamil,Pop;text-shadow:0 2px 6px rgba(0,0,0,.4);border-bottom:6px solid #FFC94A}
+#sub{left:28px;width:620px;bottom:280px;text-align:center}
+#sub.wide{left:60px;width:960px}
+#sub .box{display:inline-block;background:rgba(11,25,44,.86);border-radius:22px;padding:16px 26px 20px;font:700 44px/1.45 Tamil,Pop;text-shadow:0 2px 6px rgba(0,0,0,.4);border-bottom:6px solid #FFC94A}
 #sub .en{color:#FFC94A}
 #kw{left:0;right:0;top:210px;text-align:center}
 #kw .num{font:800 54px Pop;color:#FFC94A;letter-spacing:4px}
@@ -40,7 +41,7 @@ html,body{margin:0;padding:0;background:#0B192C;width:1080px;height:1920px;overf
 #cmpR .pr{color:#FFC94A}
 #qm{left:440px;top:700px;width:200px;height:200px;border-radius:50%;background:#FFC94A;color:#0B192C;font:800 150px/200px Pop;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.5)}
 .call{left:0;top:0;font:800 40px Pop;letter-spacing:3px;background:#FFC94A;color:#0B192C;padding:10px 26px;border-radius:40px;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.35)}
-.badge{left:140px;width:800px;font:700 46px Tamil,Pop;background:rgba(255,255,255,.95);color:#0B192C;padding:16px 30px;border-radius:24px;display:flex;align-items:center;gap:20px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.badge{left:36px;width:600px;font:700 38px Tamil,Pop;background:rgba(255,255,255,.95);color:#0B192C;padding:16px 30px;border-radius:24px;display:flex;align-items:center;gap:20px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .badge .ck{width:64px;height:64px;border-radius:50%;background:#1fae5b;color:#fff;font:800 42px/64px Pop;text-align:center;flex:none}
 .pill{left:0;top:0;font:800 36px Pop;padding:12px 26px;border-radius:40px;background:#fff;color:#0B192C;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.4);display:flex;align-items:center;gap:12px}
 .pill .dot{width:30px;height:30px;border-radius:50%}
@@ -57,10 +58,21 @@ html,body{margin:0;padding:0;background:#0B192C;width:1080px;height:1920px;overf
 .ctx{position:absolute;left:0;right:0;text-align:center}
 #c1{top:850px;font:800 92px Pop;letter-spacing:8px}
 #cl{top:975px;left:340px;right:340px;height:8px;background:#FFC94A;border-radius:4px}
-#c2{top:1010px;font:600 56px Pop}
-#c3{top:1100px;font:400 38px/1.4 Pop;color:#cfe0ff;padding:0 100px}
-#fb{position:absolute;left:330px;top:1250px;width:420px;height:110px;border-radius:60px;background:#fff;color:#0B192C;font:800 48px/110px Pop;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.4)}
+#c2{top:1000px;font:600 58px Pop}
+#c3{top:1082px;font:400 40px Pop;color:#fff;letter-spacing:2px}
+#c4{top:1150px;font:400 36px Pop;color:#cfe0ff}
+#fb{position:absolute;left:330px;top:1235px;width:420px;height:110px;border-radius:60px;background:#fff;color:#0B192C;font:800 48px/110px Pop;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.4)}
 #hand{position:absolute;left:0;top:0;font-size:110px;opacity:0}
+#pres{left:660px;top:1106px;width:394px;height:534px;border-radius:30px;overflow:hidden;border:5px solid #fff;box-shadow:0 18px 50px rgba(0,0,0,.55),0 0 0 3px rgba(11,25,44,.6);background:#0B192C}
+#pres img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:50% 0%}
+#pres .nc{position:absolute;left:0;right:0;bottom:0;height:150px;background:linear-gradient(180deg,rgba(11,25,44,.0),rgba(11,25,44,.92) 16%,#0B192C);padding:16px 18px 0}
+#pres .n1{font:800 26px Pop;color:#fff;white-space:nowrap}
+#pres .n2{font:400 22px Pop;color:#dfe8f5;margin-top:2px}
+#pres .n3{display:flex;align-items:center;gap:8px;font:800 17px Pop;letter-spacing:3px;color:#fff;margin-top:6px;border-top:2px solid rgba(255,255,255,.35);padding-top:6px}
+#pres .n3 .bi{width:28px;height:28px;font-size:12px;border-radius:7px;border-width:2px}
+#pres .chip{position:absolute;left:14px;top:14px;height:46px;padding:0 14px;border-radius:23px;background:rgba(11,25,44,.88);border:2px solid rgba(255,255,255,.8);display:flex;align-items:center;gap:6px}
+#pres .chip .mi{font-size:22px;margin-right:4px}
+#pres .chip i{display:block;width:5px;border-radius:3px;background:#fff;height:6px}
 #wipe{left:0;top:-100px;width:2600px;height:2120px;background:#0B192C;transform-origin:0 0;border-right:28px solid #FFC94A;border-left:28px solid #FFC94A;display:flex;align-items:center;justify-content:center}
 #wipe .bi{width:150px;height:150px;font-size:66px;border-radius:36px;border-width:6px}
 </style></head><body>
@@ -82,9 +94,9 @@ html,body{margin:0;padding:0;background:#0B192C;width:1080px;height:1920px;overf
   <div id="call2" class="abs call">BRAND NAME</div>
   <div id="call3" class="abs call">IDENTITY</div>
   <div id="gateck" class="abs">✓</div>
-  <div id="bd1" class="abs badge" style="top:1110px"><div class="ck">✓</div>ஒரே சுவை · Same Taste</div>
-  <div id="bd2" class="abs badge" style="top:1215px"><div class="ck">✓</div>ஒரே அளவு · 100g</div>
-  <div id="bd3" class="abs badge" style="top:1320px"><div class="ck">✓</div>ஒரே தரம் · Same Quality</div>
+  <div id="bd1" class="abs badge" style="top:1000px"><div class="ck">✓</div>ஒரே சுவை · Same Taste</div>
+  <div id="bd2" class="abs badge" style="top:1092px"><div class="ck">✓</div>ஒரே அளவு · 100g</div>
+  <div id="bd3" class="abs badge" style="top:1184px"><div class="ck">✓</div>ஒரே தரம் · Same Quality</div>
   <div id="pl1" class="abs pill"><div class="dot" style="background:#e63946"></div>SUPERMARKETS</div>
   <div id="pl2" class="abs pill"><div class="dot" style="background:#3a86ff"></div>ONLINE PLATFORMS</div>
   <div id="pl3" class="abs pill"><div class="dot" style="background:#25d366"></div>WHATSAPP</div>
@@ -94,10 +106,12 @@ html,body{margin:0;padding:0;background:#0B192C;width:1080px;height:1920px;overf
     <div class="ctx" id="c1">BUSINESS INSIGHTS</div>
     <div class="ctx" id="cl"></div>
     <div class="ctx" id="c2">Mohamed Thilshan Uwais</div>
-    <div class="ctx" id="c3">Follow for Business Ideas, Opportunities &amp; Marketing Insights</div>
+    <div class="ctx" id="c3">Business Consultant</div>
+    <div class="ctx" id="c4">Follow for More Business Insights</div>
     <div id="fb">+ Follow</div>
     <div id="hand">👆</div>
   </div>
+  <div id="pres" class="abs"><img src="assets/presenter.jpg"><div class="chip"><span class="mi">🎙</span><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="nc"><div class="n1">Mohamed Thilshan Uwais</div><div class="n2">Business Consultant</div><div class="n3"><span class="bi">BI</span>BUSINESS INSIGHTS</div></div></div>
   <div id="sub" class="abs"><div class="box"></div></div>
   <div id="wipe" class="abs"><div class="bi">BI</div></div>
 </div>
@@ -427,7 +441,7 @@ function drawChat(c,W,H,s){
 
 // ================= per-scene logic
 const UI=id=>document.getElementById(id);
-const managed=['dim','rays','wm','hook','kw','tag100','tag200','cmp','qm','call1','call2','call3','gateck','bd1','bd2','bd3','pl1','pl2','pl3','va','cta','sub','wipe'];
+const managed=['pres','dim','rays','wm','hook','kw','tag100','tag200','cmp','qm','call1','call2','call3','gateck','bd1','bd2','bd3','pl1','pl2','pl3','va','cta','sub','wipe'];
 function sh(id,op,tf=''){const e=UI(id);e.style.opacity=op;e.style.transform=tf;}
 function proj(v){const p=v.clone().project(camera);return[(p.x+1)/2*1080,(1-p.y)/2*1920];}
 function tagAt(id,v,s,dx=0,dy=0){const e=UI(id);const [x,y]=proj(v);const w=e.offsetWidth,h=e.offsetHeight;const X=clamp(x-w/2+dx,24,1056-w);sh(id,clamp(s*3),`translate(${X}px,${y-h+dy}px) scale(${Math.max(0.001,eb(s))})`);}
@@ -445,28 +459,28 @@ for(let i=1;i<8;i++)SFX.push({t:S[i]-.3,n:'whoosh'});
 const scenesFn=[
 // 1 street
 (L,D)=>{const g=sets.street;g.visible=true;setEnv('#9fd8f0',25,70,1.0,2.8,V(6,12,8));
-  const p=io(prog(L,0,5.6));
+  const p=io(prog(L,0,6.6));
   look(V(lerp(9,-.9,p),lerp(7,2.4,p),lerp(15,6.0,p)).add(sway(L)),V(lerp(0,.6,p),lerp(1.4,1.75,p),lerp(0,.8,p)));
   g.userData.tuk.position.x=lerp(-16,16,prog(L,0,4.5));g.userData.tuk.position.z=6.0;
   g.userData.tuk2.position.x=lerp(16,-16,prog(L,1.5,6.5));
-  const lady=g.userData.lady;const w=prog(L,0,2.6);lady.position.set(lerp(5.0,2.15,eo(w)),.0,2.0);lady.rotation.y=w<1?-Math.PI/2+.2:lerp(-1.2,-2.2,eo(prog(L,2.6,3.2)));
+  const lady=g.userData.lady;const w=prog(L,0,3.2);lady.position.set(lerp(5.0,2.15,eo(w)),.0,2.0);lady.rotation.y=w<1?-Math.PI/2+.2:lerp(-1.2,-2.2,eo(prog(L,3.2,3.8)));
   lady.position.y=w<1?Math.abs(Math.sin(L*9))*.05:0;
-  lady.userData.armL.rotation.x=w<1?Math.sin(L*9)*.4:0;lady.userData.armR.rotation.x=w<1?-Math.sin(L*9)*.4:-eo(prog(L,3.6,4.3))*1.2;
-  const shop=g.userData.shop;shop.rotation.y=.25;const ar=eo(prog(L,1.4,2.2));shop.userData.armR.rotation.x=-ar*1.5;shop.userData.armR.rotation.z=.12;
+  lady.userData.armL.rotation.x=w<1?Math.sin(L*9)*.4:0;lady.userData.armR.rotation.x=w<1?-Math.sin(L*9)*.4:-eo(prog(L,5.8,6.5))*1.2;
+  const shop=g.userData.shop;shop.rotation.y=.25;const ar=eo(prog(L,3.8,4.6));shop.userData.armR.rotation.x=-ar*1.5;shop.userData.armR.rotation.z=.12;
   shop.userData.head.rotation.y=Math.sin(L*1.5)*.1+.2;
   g.userData.kade.userData.hang.forEach((h,i)=>{h.rotation.z=Math.sin(L*2+i)*.06});
-  const hp=new THREE.Vector3();g.userData.held.getWorldPosition(hp);hp.y+=.4;tagAt('tag100',hp,prog(L,2.1,2.5),0,0);
+  const hp=new THREE.Vector3();g.userData.held.getWorldPosition(hp);hp.y+=.4;tagAt('tag100',hp,prog(L,5.2,5.6),0,0);
   sh('hook',eo(prog(L,.2,.7)),`scale(${eb(prog(L,.2,.7))})`);sh('wm',prog(L,.2,.8));},
 // 2 market
 (L,D)=>{const g=sets.market;g.visible=true;setEnv('#f3f5f8',18,40,1.4,1.6,V(3,10,6));
-  const p=io(prog(L,0,4.0));
+  const p=io(prog(L,0,4.8));
   look(V(lerp(.4,.1,p),lerp(2.2,1.95,p),lerp(9.5,4.9,p)).add(sway(L,.02)),V(0,lerp(1.6,1.45,p),-.2));
   const lady=g.userData.lady;lady.userData.head.rotation.y=Math.sin(L)*.2;lady.userData.armR.rotation.x=-eo(prog(L,2.6,3.3))*1.1;
-  const hp=new THREE.Vector3();g.userData.hero.getWorldPosition(hp);hp.y+=.62;tagAt('tag200',hp,prog(L,1.8,2.2));
-  const c=prog(L,4.45,4.9);sh('dim',c*.55);
-  const cl=eo(c),cr=eo(prog(L,4.6,5.05));
+  const hp=new THREE.Vector3();g.userData.hero.getWorldPosition(hp);hp.y+=.62;tagAt('tag200',hp,prog(L,3.0,3.4));
+  const c=prog(L,5.0,5.45);sh('dim',c*.55);
+  const cl=eo(c),cr=eo(prog(L,5.15,5.6));
   UI('cmpL').style.transform=`translateX(${(1-cl)*-600}px) rotate(${(1-cl)*-10}deg)`;UI('cmpR').style.transform=`translateX(${(1-cr)*600}px) rotate(${(1-cr)*10}deg)`;
-  sh('cmp',c>0?1:0);const q=prog(L,4.95,5.35);sh('qm',q>0?1:0,`scale(${eb(q)}) rotate(${Math.sin(L*6)*8*q}deg)`);
+  sh('cmp',c>0?1:0);const q=prog(L,5.5,5.9);sh('qm',q>0?1:0,`scale(${eb(q)}) rotate(${Math.sin(L*6)*8*q}deg)`);
   if(c>0){sh('tag200',0);}
   sh('hook',1-prog(L,1.2,1.6));sh('wm',1);},
 // 3 packaging
@@ -475,14 +489,14 @@ const scenesFn=[
   const ang=lerp(-.45,.35,io(prog(L,0,D)));const R=lerp(6.4,5.0,io(prog(L,0,D)));
   look(V(Math.sin(ang)*R,lerp(2.6,2.0,prog(L,0,D)),Math.cos(ang)*R),V(0,1.25,0));
   g.userData.turn.rotation.y=ang+Math.PI*4*io(prog(L,.2,D-.6));
-  const tp=io(prog(L,2.0,4.4));const y=lerp(.4,2.3,tp);
+  const tp=io(prog(L,2.6,5.0));const y=lerp(.4,2.3,tp);
   g.userData.cp1.constant=-y;g.userData.cp1.normal.set(0,1,0);g.userData.cp1.constant=-y; // keep above y
   g.userData.cp2.normal.set(0,-1,0);g.userData.cp2.constant=y; // keep below y
   g.userData.scan.position.y=y;g.userData.scan.visible=tp>0&&tp<1;g.userData.scan.scale.setScalar(1+Math.sin(L*10)*.03);
   g.userData.prem.userData.front.map=brandTex;drawLabel(brandTex.userData.ctx,512,744,0);brandTex.needsUpdate=true;
-  const pop=prog(L,4.4,5.0);const sc=1.1*(1+Math.sin(pop*Math.PI)*.08);g.userData.prem.scale.setScalar(sc);
+  const pop=prog(L,5.0,5.6);const sc=1.1*(1+Math.sin(pop*Math.PI)*.08);g.userData.prem.scale.setScalar(sc);
   g.userData.prem.position.y=.82+Math.sin(L*2)*.03;g.userData.plain.position.y=.72+Math.sin(L*2)*.03;
-  const sp=g.userData.spark;const so=Math.sin(prog(L,1.8,5.2)*Math.PI);sp.pts.material.opacity=so;
+  const sp=g.userData.spark;const so=Math.sin(prog(L,2.4,5.8)*Math.PI);sp.pts.material.opacity=so;
   sp.seeds.forEach((s,i)=>{const a=s[0]+L*(1+s[3]);const rr=.7+s[3]*.8;sp.arr[i*3]=Math.cos(a)*rr;sp.arr[i*3+1]=.5+((s[1]+L*.5*s[2])%2.2);sp.arr[i*3+2]=Math.sin(a)*rr;});sp.pts.geometry.attributes.position.needsUpdate=true;
   g.userData.sw.forEach(s=>s.visible=false);
   keyword(L,'01','PACKAGING');sh('wm',1);},
@@ -493,12 +507,12 @@ const scenesFn=[
   const p=io(prog(L,0,D));look(V(lerp(-.5,.3,p),lerp(1.9,1.75,p),lerp(4.6,3.7,p)),V(0,1.6,0));
   g.userData.turn.rotation.y=Math.atan2(camera.position.x,camera.position.z)+Math.sin(L*1.2)*.06;
   g.userData.prem.scale.setScalar(1.1);g.userData.prem.position.y=.82+Math.sin(L*2)*.03;
-  const bp=prog(L,.9,6.3);drawLabel(brandTex.userData.ctx,512,744,bp);brandTex.needsUpdate=true;
+  const bp=prog(L,1.2,6.4);drawLabel(brandTex.userData.ctx,512,744,bp);brandTex.needsUpdate=true;
   g.userData.spark.pts.material.opacity=.5;
   g.userData.sw.forEach((s,i)=>{s.visible=true;const a=L*.8+i*Math.PI/2;s.position.set(Math.cos(a)*1.6,1.4+Math.sin(a*1.3)*.4,Math.sin(a)*.8-.6);s.rotation.z=a;const k=eb(prog(L,.3+i*.15,.9+i*.15));s.scale.setScalar(Math.max(k,.001));});
   const wp=(x,y)=>{const v=V(x,y,.3);v.applyMatrix4(g.userData.turn.matrixWorld);return v;};g.userData.turn.updateMatrixWorld();
   // call-outs
-  const cpos=[[V(-.45,2.45,.5),'call1',.9+.3*5.4],[V(.45,1.85,.5),'call2',.9+.75*5.4],[V(-.4,1.0,.5),'call3',.9+1*5.4]];
+  const cpos=[[V(-.45,2.45,.5),'call1',2.76],[V(.45,1.85,.5),'call2',5.1],[V(-.4,1.0,.5),'call3',6.4]];
   for(const [v,id,tt] of cpos){tagAt(id,v,prog(L,tt-.1,tt+.3));}
   keyword(L,'02','BRANDING');sh('wm',1);},
 // 5 quality
@@ -511,7 +525,7 @@ const scenesFn=[
   const ck=prog(L-last,0,.2)*(1-prog(L-last,.7,.9));tagAt('gateck',V(0,2.9,0),ck);
   const shop=g.userData.shop;shop.rotation.y=.35;const tu=eo(prog(L,2.2,2.8))*(1-eo(prog(L,6.6,7.2)));shop.userData.armR.rotation.x=-tu*1.9;shop.userData.head.rotation.y=Math.sin(L*1.2)*.25;
   shop.userData.armL.rotation.x=-.6;
-  for(const [id,tt] of[['bd1',2.4],['bd2',3.5],['bd3',4.6]]){const q=prog(L,tt,tt+.35);sh(id,q,`translateX(${(1-eo(q))*-900}px)`);}
+  for(const [id,tt] of[['bd1',3.0],['bd2',4.2],['bd3',5.4]]){const q=prog(L,tt,tt+.35);sh(id,q,`translateX(${(1-eo(q))*-900}px)`);}
   keyword(L,'03','QUALITY');sh('wm',1);},
 // 6 marketing
 (L,D)=>{const g=sets.map;g.visible=true;setEnv('#0B192C',0,0,.9,2.6,V(5,12,6));
@@ -519,32 +533,32 @@ const scenesFn=[
   const from=V(lerp(.6,0,p1),lerp(1.6,10.8,p1),lerp(3.6,12.4,p1));const to=V(0,lerp(.7,.2,p1),lerp(.6,-.9,p1));
   from.applyAxisAngle(V(0,1,0),-orb*p1);look(from,to);
   const shop=g.userData.shop;shop.userData.armR.rotation.x=-eo(prog(L,4.4,4.9))*2.6;shop.userData.armR.rotation.z=Math.sin(L*8)*.15*prog(L,4.4,4.9);
-  const tm=[[4.6,5.5],[5.5,6.4],[6.4,7.3]];
+  const tm=[[4.5,5.3],[5.8,6.6],[7.8,8.6]];
   g.userData.arcs.forEach((a,i)=>{const pr=io(prog(L,tm[i][0],tm[i][1]));const n=Math.floor(pr*a.userData.total/6)*6;a.geometry.setDrawRange(0,n);
     a.userData.mini.forEach((m,j)=>{const u=((L-tm[i][1])*.45+j/3)%1;m.visible=L>tm[i][1];m.position.copy(a.userData.cv.getPoint(clamp(u)));m.position.y+=.1;m.rotation.y=L*2;});});
   const ids=['pl1','pl2','pl3'];const dk=['sm','ph1','ph2'];
   ids.forEach((id,i)=>{const v=g.userData.dest[dk[i]].clone();v.y+=i==0?.1:.0;tagAt(id,v,prog(L,tm[i][1]-.2,tm[i][1]+.2),0,i==1?-40:-10);});
-  const cart=(L>7.7?1:0)+(L>8.7?1:0)+(L>9.7?1:0);const press=(L>7.4&&L<7.9)||(L>8.4&&L<8.9)||(L>9.4&&L<9.9);
+  const cart=(L>9.1?1:0)+(L>9.9?1:0)+(L>10.7?1:0);const press=(L>8.8&&L<9.3)||(L>9.6&&L<10.1)||(L>10.4&&L<10.9);
   const t1=g.userData.ph1.userData.tex;drawShop(t1.userData.ctx,400,720,{cart,press});t1.needsUpdate=true;
-  const t2=g.userData.ph2.userData.tex;drawChat(t2.userData.ctx,400,720,{n:(L>7.6?1:0)+(L>8.5?1:0)+(L>9.4?1:0)});t2.needsUpdate=true;
+  const t2=g.userData.ph2.userData.tex;drawChat(t2.userData.ctx,400,720,{n:(L>9.0?1:0)+(L>9.8?1:0)+(L>10.6?1:0)});t2.needsUpdate=true;
   const tk=g.userData.tuk;const a=-L*.55+1;tk.position.set(Math.cos(a)*4.6,.28,Math.sin(a)*4.6);tk.rotation.y=-a+Math.PI;
   g.userData.ppl.forEach((pp,i)=>{pp.position.y=.25+Math.abs(Math.sin(L*4+i))*.04*(L>tm[Math.min(2,Math.floor(i/2))][1]?1:0);pp.userData.armR.rotation.x=L>tm[Math.min(2,Math.floor(i/2))][1]+.3?-2.4-Math.sin(L*7+i)*.3:0;});
   keyword(L,'04','MARKETING');{const f=1-prog(L,4.0,4.5);UI('kw').style.opacity=Math.min(+UI('kw').style.opacity,f);}const kf=1-prog(L,4.3,4.6)*0;sh('wm',1);},
 // 7 value addition
 (L,D)=>{const g=sets.studio;g.visible=true;setEnv('#0B192C',0,0,.7,2.4,V(4,10,7));rim.intensity=30;
   g.userData.pod.visible=false;g.userData.s7.visible=true;g.userData.scan.visible=false;g.userData.sw.forEach(s=>s.visible=false);g.userData.spark.pts.material.opacity=0;
-  const pA=io(prog(L,.0,4.4)),pB=io(prog(L,4.4,8.6)),pC=io(prog(L,8.7,10.2));
+  const pA=io(prog(L,.0,4.6)),pB=io(prog(L,4.6,9.3)),pC=io(prog(L,9.6,11.2));
   let from=V(lerp(-3.6,-2.2,pA),1.9,lerp(4.4,3.8,pA)),to=V(-2.6,1.0,0);
-  if(L>4.4){from=V(lerp(-2.2,1.9,pB),lerp(1.9,2.3,pB),lerp(3.8,5.2,pB));to=V(lerp(-2.6,1.2,pB),lerp(1.0,1.0,pB),0);}
-  if(L>8.7){from=V(lerp(1.9,0,pC),lerp(2.3,1.2,pC),lerp(5.2,10.5,pC));to=V(lerp(1.2,0,pC),lerp(1.0,1.6,pC),0);}
+  if(L>4.6){from=V(lerp(-2.2,1.9,pB),lerp(1.9,2.3,pB),lerp(3.8,5.2,pB));to=V(lerp(-2.6,1.2,pB),lerp(1.0,1.0,pB),0);}
+  if(L>9.6){from=V(lerp(1.9,0,pC),lerp(2.3,1.2,pC),lerp(5.2,10.5,pC));to=V(lerp(1.2,0,pC),lerp(1.0,1.6,pC),0);}
   look(from.add(sway(L,.02)),to);
   g.userData.pl7.rotation.y=Math.sin(L)*.3;g.userData.pr7.rotation.y=Math.sin(L*.8)*.25-.2;g.userData.pr7.position.y=1.2+Math.sin(L*2)*.05;
-  g.userData.steps.forEach((b,i)=>{const q=prog(L,5.0+i*.65,5.4+i*.65);b.visible=q>0;b.scale.setScalar(Math.max(.001,eb(q)));b.position.y=.25+i*.32;b.position.y+=(1-eo(q))*2;});
-  const v1=V(-2.6,1.75,0),v2=V(2.6,2.2,0);tagAt('tag100',v1,prog(L,.8,1.2)*(1-prog(L,8.5,8.8)));tagAt('tag200',v2,prog(L,7.7,8.1)*(1-prog(L,8.5,8.8)));
-  const shp=g.userData.shop7;const cel=prog(L,9.0,9.4);shp.userData.armR.rotation.z=-cel*2.6;shp.userData.armL.rotation.z=cel*2.6;shp.position.y=Math.abs(Math.sin(L*6))*.12*cel;
-  const cf=g.userData.conf;cf.conf.visible=L>8.9;const m=new THREE.Object3D();const tt=L-8.9;
+  g.userData.steps.forEach((b,i)=>{const q=prog(L,5.6+i*.7,6.0+i*.7);b.visible=q>0;b.scale.setScalar(Math.max(.001,eb(q)));b.position.y=.25+i*.32;b.position.y+=(1-eo(q))*2;});
+  const v1=V(-2.6,1.75,0),v2=V(2.6,2.2,0);tagAt('tag100',v1,prog(L,.8,1.2)*(1-prog(L,9.4,9.7)));tagAt('tag200',v2,prog(L,8.5,8.9)*(1-prog(L,9.4,9.7)));
+  const shp=g.userData.shop7;const cel=prog(L,10.2,10.6);shp.userData.armR.rotation.z=-cel*2.6;shp.userData.armL.rotation.z=cel*2.6;shp.position.y=Math.abs(Math.sin(L*6))*.12*cel;
+  const cf=g.userData.conf;cf.conf.visible=L>10.1;const m=new THREE.Object3D();const tt=L-10.1;
   cf.cs.forEach((s,i)=>{m.position.set(s[0]+Math.sin(tt*2+s[3])*.3,6-((tt*s[5]*1.6+s[1])%7),s[2]);m.rotation.set(s[3]+tt*3,s[4]+tt*2,0);m.updateMatrix();cf.conf.setMatrixAt(i,m.matrix);});cf.conf.instanceMatrix.needsUpdate=true;
-  const vq=prog(L,9.0,9.45);sh('va',vq>0?1:0,`scale(${eb(vq)*1})`);sh('rays',vq*.9,`rotate(${L*12}deg)`);sh('dim',vq*.25);
+  const vq=prog(L,10.2,10.65);sh('va',vq>0?1:0,`scale(${eb(vq)*1})`);sh('rays',vq*.9,`rotate(${L*12}deg)`);sh('dim',vq*.25);
   sh('wm',1);},
 // 8 CTA
 (L,D)=>{const g=sets.cta;g.visible=true;setEnv('#0B192C',6,14,.8,2.0,V(3,6,8));
@@ -552,26 +566,26 @@ const scenesFn=[
   g.userData.ps.forEach((p,i)=>{const s=p.userData.s;p.position.set(s[0],s[1]+L*s[4]*.6-((s[1]+L*s[4]*.6+6>12)?12:0),s[2]);p.rotation.set(Math.sin(L*.5+s[3])*.4,L*.4+s[3],0);});
   sh('cta',1);
   const a=eb(prog(L,.2,.8));UI('por').style.transform=`scale(${Math.max(.001,a)})`;UI('por').style.opacity=prog(L,.2,.4);
-  [['c1',.8],['cl',1.2],['c2',1.4],['c3',2.0]].forEach(([id,tt])=>{const q=eo(prog(L,tt,tt+.5));UI(id).style.opacity=q;UI(id).style.transform=id==='cl'?`scaleX(${q})`:`translateY(${(1-q)*40}px)`;});
-  const fb=UI('fb');const fq=prog(L,2.6,3.0);const press=prog(L,9.0,9.15)*(1-prog(L,9.15,9.35));const done=L>9.2;
+  [['c1',.8],['cl',1.2],['c2',1.4],['c3',1.8],['c4',2.3]].forEach(([id,tt])=>{const q=eo(prog(L,tt,tt+.5));UI(id).style.opacity=q;UI(id).style.transform=id==='cl'?`scaleX(${q})`:`translateY(${(1-q)*40}px)`;});
+  const fb=UI('fb');const fq=prog(L,2.8,3.2);const press=prog(L,9.4,9.55)*(1-prog(L,9.55,9.75));const done=L>9.6;
   fb.style.opacity=fq;fb.style.transform=`scale(${eb(fq)*(1+Math.sin(L*5)*.03*(done?0:1))*(1-press*.12)})`;
   fb.textContent=done?'✓ Following':'+ Follow';fb.style.background=done?'#FFC94A':'#fff';
-  const hd=UI('hand');const hq=prog(L,8.3,8.9)*(1-prog(L,10.0,10.4));hd.style.opacity=hq;hd.style.transform=`translate(${lerp(900,560,eo(prog(L,8.3,8.9)))}px,${lerp(1500,1300,eo(prog(L,8.3,8.9)))+press*20}px)`;
+  const hd=UI('hand');const hq=prog(L,8.7,9.3)*(1-prog(L,10.4,10.8));hd.style.opacity=hq;hd.style.transform=`translate(${lerp(900,560,eo(prog(L,8.7,9.3)))}px,${lerp(1480,1285,eo(prog(L,8.7,9.3)))+press*20}px)`;
   UI('por').style.boxShadow=`0 0 0 ${10+Math.sin(L*3)*4}px #FFC94A,0 30px 80px rgba(0,0,0,.6)`;
 },
 ];
 // sfx
 const s=S;
-SFX.push({t:s[0]+2.1,n:'pop'},{t:s[1]+1.8,n:'pop'},{t:s[1]+1.9,n:'cash'},{t:s[1]+4.45,n:'swoosh2'},{t:s[1]+4.95,n:'boing'},
- {t:s[2]+.25,n:'hit'},{t:s[2]+2.0,n:'shimmer'},{t:s[2]+4.4,n:'ding'},
- {t:s[3]+.25,n:'hit'},{t:s[3]+.9+.3*5.4,n:'ding'},{t:s[3]+.9+.75*5.4,n:'pop'},{t:s[3]+6.3,n:'ding'},
+SFX.push({t:s[0]+5.2,n:'pop'},{t:s[1]+3.0,n:'pop'},{t:s[1]+3.1,n:'cash'},{t:s[1]+5.0,n:'swoosh2'},{t:s[1]+5.5,n:'boing'},
+ {t:s[2]+.25,n:'hit'},{t:s[2]+2.6,n:'shimmer'},{t:s[2]+5.0,n:'ding'},
+ {t:s[3]+.25,n:'hit'},{t:s[3]+2.76,n:'ding'},{t:s[3]+5.1,n:'pop'},{t:s[3]+6.4,n:'ding'},
  {t:s[4]+.25,n:'hit'});
 for(let k=0;k<5;k++)SFX.push({t:s[4]+.78+k*1.5556,n:'beep'});
-SFX.push({t:s[4]+2.4,n:'tick'},{t:s[4]+3.5,n:'tick'},{t:s[4]+4.6,n:'tick'});
-SFX.push({t:s[5]+.25,n:'hit'},{t:s[5]+5.4,n:'notif'},{t:s[5]+6.3,n:'notif'},{t:s[5]+7.2,n:'notif'},{t:s[5]+7.6,n:'msg'},{t:s[5]+8.5,n:'msg'},{t:s[5]+9.4,n:'msg'},{t:s[5]+7.7,n:'click'},{t:s[5]+8.7,n:'click'},{t:s[5]+9.7,n:'click'});
-SFX.push({t:s[6]+.8,n:'pop'});for(let i=0;i<4;i++)SFX.push({t:s[6]+5.0+i*.65,n:'step'+i});
-SFX.push({t:s[6]+7.7,n:'cash'},{t:s[6]+7.4,n:'riser'},{t:s[6]+9.0,n:'impact'},{t:s[6]+9.0,n:'cheer'});
-SFX.push({t:s[7]+.2,n:'shimmer'},{t:s[7]+.8,n:'hit'},{t:s[7]+2.6,n:'pop'},{t:s[7]+9.05,n:'click'},{t:s[7]+9.2,n:'ding'});
+SFX.push({t:s[4]+3.0,n:'tick'},{t:s[4]+4.2,n:'tick'},{t:s[4]+5.4,n:'tick'});
+SFX.push({t:s[5]+.25,n:'hit'},{t:s[5]+5.1,n:'notif'},{t:s[5]+6.4,n:'notif'},{t:s[5]+8.4,n:'notif'},{t:s[5]+9.0,n:'msg'},{t:s[5]+9.8,n:'msg'},{t:s[5]+10.6,n:'msg'},{t:s[5]+9.1,n:'click'},{t:s[5]+9.9,n:'click'},{t:s[5]+10.7,n:'click'});
+SFX.push({t:s[6]+.8,n:'pop'});for(let i=0;i<4;i++)SFX.push({t:s[6]+5.6+i*.7,n:'step'+i});
+SFX.push({t:s[6]+8.5,n:'cash'},{t:s[6]+8.6,n:'riser'},{t:s[6]+10.2,n:'impact'},{t:s[6]+10.2,n:'cheer'});
+SFX.push({t:s[7]+.2,n:'shimmer'},{t:s[7]+.8,n:'hit'},{t:s[7]+2.8,n:'pop'},{t:s[7]+9.45,n:'click'},{t:s[7]+9.6,n:'ding'});
 
 function subFor(t){for(const c of TL.subs)if(t>=c.a&&t<c.b)return c;return null;}
 let lastSub=null;
@@ -582,6 +596,11 @@ window.renderAt=function(t){
   let i=0;while(i<7&&t>=S[i+1])i++;
   const L=t-S[i],D=S[i+1]-S[i];
   scenesFn[i](L,D);
+  UI('sub').classList.toggle('wide',i===7);
+  if(i<7){const q=eo(prog(t,.4,1.1));sh('pres',q,`translateX(${(1-q)*460}px)`);
+    const lv=TL.level;const bars=UI('pres').querySelectorAll('.chip i');
+    bars.forEach((b,k)=>{const f=Math.floor(t*30)-k;const v=lv[Math.max(0,f)]||0;const h=6+v*28*(0.6+0.4*Math.abs(Math.sin(t*11+k*1.7)));b.style.height=h.toFixed(1)+'px';b.style.opacity=.55+v*.45;});
+    UI('pres').querySelector('img').style.transform=`scale(${1.0+0.015*Math.sin(t*.3)})`;}
   // subtitle
   const c=subFor(t);
   if(c){const b=UI('sub').querySelector('.box');if(lastSub!==c){b.innerHTML=c.text.replace(/([A-Za-z0-9][A-Za-z0-9.]*(?:[ ,]+[A-Za-z0-9][A-Za-z0-9.]*)*)/g,'<span class="en">$1</span>');lastSub=c;}
