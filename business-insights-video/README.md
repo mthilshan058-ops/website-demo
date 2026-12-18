@@ -4,6 +4,7 @@
 |---|---|---|
 | 01 | ஒரே பொருள், இரண்டு விலைகள். ஏன்? (Value Addition) | `episodes/01-same-product-two-prices/BusinessInsights_EP01_SameProductTwoPrices_FINAL.mp4` |
 | 02 | HOME-BASED CLOUD KITCHEN: வீட்டிலிருந்தே ஒரு வணிகம்! | `episodes/02-home-cloud-kitchen/BusinessInsights_EP02_HomeCloudKitchen_FINAL.mp4` |
+| 03 | சிறு வணிகங்கள் வளர்ச்சியடையாமல் இருப்பதற்கான 5 காரணங்கள்! | `episodes/03-five-reasons-growth/BusinessInsights_EP03_FiveReasonsGrowth_FINAL.mp4` |
 
 - **House style for every episode:** [`SERIES_GUIDE.md`](SERIES_GUIDE.md)
 - **Production template:** `template/` (run `npm i`, then follow the "How to make a new episode" section of the guide)
@@ -13,3 +14,10 @@
 - Length about 90 s (the user's brief asked for 75–90 s); voice sped up 10% (`TEMPO=1.10`) to fit the full script.
 - 12 narration paragraphs grouped into 8 scene segments by `build/make_segs.py`; subtitle cues are written per paragraph in `build/timeline.py`.
 - Ending: free-guide PDF + Comment "CLOUD KITCHEN" + share, then the series end card with no extra voice line.
+
+### Episode 03 differences (approved by the user)
+- Length about 116 s (the user's brief asked for 90–120 s), voice at normal speed (`TEMPO=1.0`), 8 voice segments = 8 scenes.
+- Presenter shown as a **small round portrait top-right** (about 14% of the width) with an animated waveform ring driven by the voice level and the name plate "Mohamed Thilshan Uwais / BUSINESS INSIGHTS". The bottom-right card is not used, so subtitles run full width at the bottom.
+- Each reason opens with a large animated number (01–05) that shrinks into a badge in the top-left corner.
+- All shop names are invented (Raja Stores, Nila Mart, Kavi's Spice House, Malar Cakes, Selvi Textiles, Ganesh Smart Mart). The dashboards show no figures, so no financial statistics are made up.
+- The last voice line (Follow) plays over the series end card; the hand taps "Follow" on the spoken word.
