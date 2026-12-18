@@ -8,8 +8,9 @@ This repository produces a Tamil business-education reel series for the **Busine
 - Reusable production template: `business-insights-video/template/` (Three.js + Playwright renderer, timeline, audio mixer, presenter assets)
 
 Non-negotiables:
+- **Facebook Reels safe zone:** keep all text, subtitles, the presenter and key action inside x 90–990, y 230–1590 and out of the bottom-right button column (x ≥ 900, y ≥ 1280). Check every test frame with `template/assets/reel_safe_zone.png` (see SERIES_GUIDE §4b).
 - Format: 1080×1920, 60–75 s, MP4.
-- Layout: presenter card in the bottom-right corner with the name band; subtitles in the left column; final screen with the round portrait and the fixed Facebook CTA line.
+- Layout: presenter with the name band and subtitles placed inside the Reels safe zone (no longer in the bottom-right corner, which the Reels buttons cover); final screen with the round portrait and the fixed Facebook CTA line.
 - Voice: Speechify **"Murugan"** through Speko (`speechify:simba-3.5`).
 - Brand: Deep Navy `#0B192C` and white, with a gold accent.
 - Never alter the presenter's face (crop and scale only).

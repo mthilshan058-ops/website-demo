@@ -36,8 +36,25 @@ Keep the content to **four numbered points**. Use the same characters throughout
 - Motion graphics highlight the English business terms: keyword titles, pills, call-outs and price tags.
 - Little text: one keyword title per scene, plus a few short badges or pills.
 
+## 4b. Facebook Reels safe zone (MANDATORY, from the user's feedback on EP03)
+Facebook covers parts of a reel with its own interface and crops the sides on tall phones.
+In the 1080×1920 frame these areas are **covered or cut off**:
+
+| Area | Covered by |
+|---|---|
+| Top 0–230px | status bar, back arrow, search and ⋯ buttons |
+| Left 0–90px and right 990–1080px | side crop on tall phones |
+| Right column x ≥ 900, y ≥ 1280 | Like / Comment / Share / Save buttons |
+| Bottom y ≥ 1590 | page name, caption, search bar |
+
+- All text, subtitles, the presenter, badges, pills and important 3D action must stay inside **x 90–990, y 230–1590**, and out of the bottom-right block.
+- Subtitles: `left 80px, width 820px, bottom 350px` (the box ends at y ≈ 1570 and x ≈ 900).
+- The presenter is never in a corner. Its top edge is at y ≥ 230 and it stays inside x 90–990.
+- **Check:** `template/assets/reel_safe_zone.png` is a red mask of these areas. Overlay it on every test frame (`ffmpeg -i frame.jpg -i reel_safe_zone.png -filter_complex overlay`). Nothing important may sit in red.
+
 ## 5. Presenter card (bottom-right corner, scenes 1–7)
-- Position `left 660px, top 1106px, 394 × 534px`, rounded 30px, 5px white border, soft shadow. It slides in at 0.4 s.
+- ⚠️ EP01/EP02 used `left 660px, top 1106px, 394 × 534px`; this overlaps the Reels buttons and caption (see 4b). From EP04 on, move the card inside the safe zone.
+- Old position `left 660px, top 1106px, 394 × 534px`, rounded 30px, 5px white border, soft shadow. It slides in at 0.4 s.
 - Photo: `template/assets/presenter.jpg`, a plain crop of the original portrait. **Never alter the face** (cropping and scaling only).
 - Top-left of the card: a podcast chip (🎙 + 6 sound bars that move with the narration's loudness).
 - Name band at the bottom: **Mohamed Thilshan Uwais** / Business Consultant / [BI] BUSINESS INSIGHTS.
@@ -79,5 +96,6 @@ Keep the content to **four numbered points**. Use the same characters throughout
    - Keep the shared parts unchanged: the presenter card, subtitle layout, wipe, CTA, brand CSS, helpers, `makePerson`, `makeTuk`, `makePalm` and `makeKade`.
    - Rebuild the story sets and `scenesFn[0..6]` for the new topic.
    - Set every animation and SFX cue to the spoken word it illustrates: `L = 0.35 + word_time`, or `0.6 + word_time` in scene 1.
-6. `python3 build/timeline.py`, then serve the folder (`python3 -m http.server 8765`), then `node render.js test <times…>` to check frames.
-7. `node render.js full`, then `python3 build/audio.py`, then normalize with loudnorm I=−14, then mux. Check the frames again, then deliver `…_FINAL.mp4` + `.ta.srt`.
+6. Check every test frame against the safe-zone mask (section 4b).
+7. `python3 build/timeline.py`, then serve the folder (`python3 -m http.server 8765`), then `node render.js test <times…>` to check frames.
+8. `node render.js full`, then `python3 build/audio.py`, then normalize with loudnorm I=−14, then mux. Check the frames again, then deliver `…_FINAL.mp4` + `.ta.srt`.
