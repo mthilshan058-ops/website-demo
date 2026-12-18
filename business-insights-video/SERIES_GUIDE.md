@@ -53,12 +53,11 @@ In the 1080×1920 frame these areas are **covered or cut off**:
 - **Check:** `template/assets/reel_safe_zone.png` is a red mask of these areas. Overlay it on every test frame (`ffmpeg -i frame.jpg -i reel_safe_zone.png -filter_complex overlay`). Nothing important may sit in red.
 
 ## 5. Presenter card (bottom-right corner, scenes 1–7)
-- ⚠️ EP01/EP02 used `left 660px, top 1106px, 394 × 534px`; this overlaps the Reels buttons and caption (see 4b). From EP04 on, move the card inside the safe zone.
-- Old position `left 660px, top 1106px, 394 × 534px`, rounded 30px, 5px white border, soft shadow. It slides in at 0.4 s.
+- Position (safe zone, used since the Reels fix): `left 720px, top 905px, 260 × 352px`, rounded 22px, 4px white border, soft shadow. It slides in at 0.4 s. (The old `left 660, top 1106, 394 × 534` was covered by the Reels buttons.)
 - Photo: `template/assets/presenter.jpg`, a plain crop of the original portrait. **Never alter the face** (cropping and scaling only).
 - Top-left of the card: a podcast chip (🎙 + 6 sound bars that move with the narration's loudness).
 - Name band at the bottom: **Mohamed Thilshan Uwais** / Business Consultant / [BI] BUSINESS INSIGHTS.
-- Subtitles use the **left column** (left 28px, width 620px, bottom 280px) so they never overlap the card. On the final screen they are full width.
+- Subtitles: `left 90px, width 800px, bottom 345px`, 42px font, below the card and clear of the Reels buttons and caption.
 
 ## 6. Final screen (scene 8)
 - Round portrait (`template/assets/portrait.jpg`) with a white ring and a gold outer ring, on navy with floating 3D products.
