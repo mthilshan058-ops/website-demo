@@ -158,8 +158,14 @@ html,body{margin:0;padding:0;background:#0B192C;width:1080px;height:1920px;overf
 .tag.s .p{border-left-width:16px;border-right-width:16px;border-top-width:18px}
 .tag.n .t{background:#0B192C;color:#FFC94A;border-color:#FFC94A}
 .tag.n .p{border-top-color:#FFC94A}
+#kw{left:0;right:0;top:440px;text-align:center}
+#kw .w{font:800 100px/1.05 Pop;color:#fff;white-space:nowrap;text-shadow:0 6px 0 #0B192C,0 14px 40px rgba(0,0,0,.65)}
+#kw .w b{color:#FFC94A}
+#kw .bar{width:320px;height:10px;background:#FFC94A;border-radius:5px;margin:14px auto 0;box-shadow:0 4px 16px rgba(0,0,0,.4)}
+#kw .s{display:inline-block;margin-top:14px;font:800 34px Tamil,Pop;color:#0B192C;background:#fff;padding:6px 22px 10px;border-radius:14px}
+#tr{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0;transform-origin:50% 45%}
 </style></head><body>
-<canvas id="c"></canvas>
+<canvas id="c"></canvas><canvas id="tr" width="1080" height="1920"></canvas>
 <div id="ui">
   <div id="hook" class="abs"><div class="box"><div class="l1">வணிக வளர்ச்சிக்கு</div><div class="l2"><span class="e">Personal Branding</span> ஏன் முக்கியம்?</div><div class="l3">PERSONAL BRANDING</div></div></div>
   <div id="ttl" class="abs"><div class="k">BUSINESS INSIGHTS</div><div class="a">PERSONAL</div><div class="b">BRANDING</div></div>
@@ -176,6 +182,7 @@ html,body{margin:0;padding:0;background:#0B192C;width:1080px;height:1920px;overf
     <div class="r"><span class="i">🤝</span><span class="s">சேவைகள்</span><span class="ok">✓</span></div></div>
   <div id="x1" class="abs xx">✕</div><div id="x2" class="abs xx">✕</div>
   <div id="qb" class="abs">?</div><div id="eq1" class="abs">=</div>
+  <div id="kw" class="abs"><div class="w"></div><div class="bar"></div></div>
   <div id="fin" class="abs"><div class="k" id="fk">PERSONAL BRANDING</div><br><div class="a" id="fa">உங்களைப் பிரபலப்படுத்துவது மாத்திரமல்ல</div><br><div class="b" id="fbb">மக்களிடம் நம்பிக்கையை உருவாக்கும்</div><br><div class="c" id="fcc">MARKETING STRATEGY</div></div>
   <div id="cta" class="abs">
     <div id="por"><img id="porimg"><div id="mono">MTU</div></div>
@@ -334,7 +341,7 @@ function crowd(g,n,seed){const r=rng(seed);const ps=[];for(let i=0;i<n;i++){cons
   const p=makePerson(fem?{skin:['#8d5a3b','#a0694a','#7a4b30'][i%3],saree:SHIRTS[i%10],shirt:SHIRTS[i%10],bun:true}:{skin:['#8d5a3b','#a0694a','#6b4229'][i%3],shirt:SHIRTS[(i+3)%10],sarong:['#2a6f97','#5b5b5b','#7d4e2a'][i%3],moustache:r()<.6});
   p.scale.setScalar(.72);g.add(p);ps.push(p);}return ps;}
 function lightsString(g,W,y,z,n=12){const bs=[];for(let i=0;i<n;i++){const b=mesh(new THREE.SphereGeometry(.06,8,6),new THREE.MeshStandardMaterial({color:0xffe29a,emissive:0xffc94a,emissiveIntensity:1.5}),-W/2+i*W/(n-1),y-Math.sin(i/(n-1)*Math.PI)*.12,z,g);bs.push(b);}return bs;}
-const managed=['hook','ttl','t1','t2','t3','t4','t5','p1','p2','p3','p4','p5','p6','chk','x1','x2','qb','eq1','fin','cta','pcn','pc','sub','wipe'];
+const managed=['hook','ttl','t1','t2','t3','t4','t5','p1','p2','p3','p4','p5','p6','chk','x1','x2','qb','eq1','fin','kw','cta','pcn','pc','sub','wipe'];
 function sh(id,op,tf=''){const e=UI(id);e.style.opacity=op;e.style.transform=tf;}
 const _html={};function txt(id,h){if(_html[id]!==h){UI(id).innerHTML=h;_html[id]=h;}}
 function cls(id,c){const e=UI(id);if(e.dataset.k!==c){e.dataset.k=c;e.className=e.className.split(' ').filter(x=>!['g','n','r','red','goldt'].includes(x)).join(' ')+(c?' '+c:'');}}
@@ -417,19 +424,21 @@ function productBox(p,x,y,z,col,s=1){const g=new THREE.Group();g.position.set(x,
 function studioFloor(g,r=7){const f=mesh(new THREE.CylinderGeometry(r,r,.2,64),MS('#102542',{roughness:.35,metalness:.35}),0,-.1,0,g);f.receiveShadow=true;
   const ring=mesh(new THREE.TorusGeometry(r*.62,.035,8,96),new THREE.MeshStandardMaterial({color:0xFFC94A,emissive:0xFFC94A,emissiveIntensity:1.2}),0,.02,0,g);ring.rotation.x=Math.PI/2;
   const ring2=mesh(new THREE.TorusGeometry(r*.98,.05,8,96),new THREE.MeshStandardMaterial({color:0xFFC94A,emissive:0xFFC94A,emissiveIntensity:.8}),0,.02,0,g);ring2.rotation.x=Math.PI/2;
-  for(let k=0;k<3;k++){const a=mesh(new THREE.TorusGeometry(6+k*1.6,.03,6,80,Math.PI),new THREE.MeshStandardMaterial({color:0xffffff,emissive:k%2?0xFFC94A:0x6fa8ff,emissiveIntensity:.9,transparent:true,opacity:.6}),0,0,-6-k*1.5,g);}
+  for(let k=0;k<3;k++){const a=mesh(new THREE.TorusGeometry(13+k*2.2,.03,6,80,Math.PI),new THREE.MeshStandardMaterial({color:0xffffff,emissive:k%2?0xFFC94A:0x6fa8ff,emissiveIntensity:.9,transparent:true,opacity:.6}),0,0,-15-k*2,g);}
   return f;}
 const STUDIO=()=>{setEnv('#0B192C',14,40,.95,2.0,V(4,10,8));rim.intensity=30;rim.position.set(0,5,-3);};
+function dio(g,w,d,cx,cz,col){const b=mesh(RB(w,.3,d,.08),MS(col,{roughness:.8}),cx,-.13,cz,g);b.receiveShadow=true;const e=mesh(RB(w+.16,.16,d+.16,.05),MS(GOLD,{metalness:.7,roughness:.3,emissive:GOLD,emissiveIntensity:.25}),cx,-.2,cz,g);return b;}
+const DIO=()=>{setEnv('#0B192C',34,80,1.05,2.4,V(5,12,8));rim.intensity=25;rim.position.set(0,6,-5);};
+function kwAt(html,q,top=440){const e=UI('kw');const w=e.querySelector('.w');if(w.innerHTML!==html)w.innerHTML=html;e.style.top=top+'px';q=clamp(q);sh('kw',clamp(q*2),`translateY(${(1-eo(q))*30}px) scale(${lerp(.92,1,eo(q))})`);w.style.letterSpacing=lerp(26,4,eo(q))+'px';e.querySelector('.bar').style.transform=`scaleX(${eo(clamp(q*1.4-.4))})`;}
 // ================= sets
 // --- STUDIO (navy floor, gold rings, sparkles)
-{const g=new THREE.Group();sets.studio=g;scene.add(g);studioFloor(g,7);g.userData={spark:sparkles(g,40,11,[16,9,10],3.5)};}
+{const g=new THREE.Group();sets.studio=g;scene.add(g);studioFloor(g,16);g.userData={spark:sparkles(g,40,11,[16,9,10],3.5)};}
 // --- six real owner phones (positioned per scene)
 const PH=[];{const g=new THREE.Group();sets.ph=g;scene.add(g);OWN.forEach((im,k)=>{const p=makeReelPhone(photoTex(im));g.add(p);PH.push(p);});}
 function phonesOff(){PH.forEach(p=>p.visible=false);}
 // --- PLAZA (ad billboard vs owner identity)
 {const g=new THREE.Group();sets.plaza=g;scene.add(g);
-  box(80,.1,80,'#d9d4c7',0,-.05,0,g).receiveShadow=true;
-  for(let i=-6;i<=6;i++){box(.05,.012,24,'#c9c3b4',i*2,.005,0,g);box(24,.012,.05,'#c9c3b4',0,.005,i*2,g);}
+  dio(g,13,8.5,0,.8,'#e9e4d8');
   const bb=new THREE.Group();bb.position.set(-3.6,0,-.6);g.add(bb);
   for(const x of[-1.3,1.3])cyl(.09,.09,2.4,8,'#5b6068',x,1.2,0,bb);
   box(3.5,1.95,.14,'#2b2f36',0,3.2,0,bb);mesh(new THREE.PlaneGeometry(3.3,1.8),new THREE.MeshStandardMaterial({map:billTex(),roughness:.6}),0,3.2,.075,bb);
@@ -442,15 +451,12 @@ function phonesOff(){PH.forEach(p=>p.visible=false);}
   g.traverse(m=>{if(m.isMesh){m.castShadow=true;m.receiveShadow=true}});}
 // --- STREET (two shops, same goods)
 {const g=new THREE.Group();sets.street=g;scene.add(g);
-  box(80,.1,80,'#d6d0c2',0,-.05,0,g).receiveShadow=true;
-  box(80,.03,3.2,'#4a4e55',0,.0,5.2,g).receiveShadow=true;for(let i=0;i<22;i++)box(1.1,.04,.12,'#f1ead2',-24+i*2.4,.01,5.2,g);
-  box(80,.06,2.2,'#e6e0d2',0,.02,2.6,g).receiveShadow=true;
+  dio(g,18,8.6,0,1.9,'#e6e0d2');box(17.6,.03,1.9,'#3c4250',0,.035,5.2,g).receiveShadow=true;for(let i=0;i<12;i++)box(.9,.04,.1,'#f1ead2',-7.7+i*1.4,.045,5.2,g);
   const goods=['#e63946','#2a9d8f','#f4a261','#457b9d','#e9c46a','#8ab17d'];
   const A=makeShop({w:3.0,h:2.7,d:2.2,wall:'#eef1f6',roof:'#5b6068',awn1:'#457b9d',awn2:'#ffffff',sign:signTex('NOVA MART','#ffffff',NAVY,null,{border:'#457b9d'}),seed:4,goods});A.position.set(-1.65,0,0);g.add(A);
   const B=makeShop({w:3.0,h:2.7,d:2.2,wall:'#eef1f6',roof:'#5b6068',awn1:NAVY,awn2:'#ffffff',sign:signTex('STAR MART',NAVY,GOLD,null,{border:GOLD}),seed:4,goods});B.position.set(1.65,0,0);g.add(B);
-  for(const x of[-6.2,6.2]){const t=makeTree(1.1,x>0?3:4);t.position.set(x,0,1.2);g.add(t);}
-  for(const x of[-8.5,8.5]){const s=makeShop({w:2.6,h:2.4,d:2,wall:'#f3e6c8',awn1:'#2a9d8f',sign:signTex('CAFE','#ffffff',NAVY),seed:9});s.position.set(x,0,-.3);g.add(s);}
-  {const r=rng(17);const bc=['#f6e7cf','#e8f1ff','#fde2c8','#e6f4ea','#fff3f0','#dfe6ee'];for(let k=0;k<12;k++){const w=2+r()*2,h=3+r()*5;const b=box(w,h,2.5,bc[k%6],-15+k*2.8,h/2,-6.5-r()*3,g);for(let j=0;j<Math.floor(h/1.1);j++)box(w*.7,.35,.05,'#8cc0e0',-15+k*2.8,1+j*1.1,b.position.z+1.26,g);}}
+  for(const x of[-4.6,4.6]){const t=makeTree(1.1,x>0?3:4);t.position.set(x,0,1.2);g.add(t);}
+  for(const x of[-7.0,7.0]){const s=makeShop({w:2.4,h:2.3,d:1.8,wall:'#f3e6c8',awn1:'#2a9d8f',sign:signTex('CAFE','#ffffff',NAVY),seed:9});s.position.set(x,0,-.3);g.add(s);}
   const prodA=[],prodB=[];[-.7,0,.7].forEach((x,k)=>{prodA.push(productBox(g,-1.65+x,3.7,1.3,goods[k*2],.9));prodB.push(productBox(g,1.65+x,3.7,1.3,goods[k*2],.9));});
   const owner=makePerson({skin:'#8d5a3b',shirt:NAVY,sarong:'#2b2d42',moustache:true});owner.scale.setScalar(.8);g.add(owner);
   const oPh=makeReelPhone(ownerVidTex(0));g.add(oPh);
@@ -469,19 +475,19 @@ function phonesOff(){PH.forEach(p=>p.visible=false);}
   g.traverse(m=>{if(m.isMesh){m.castShadow=true;m.receiveShadow=true}});}
 // --- HOME (customer watching owner videos)
 {const g=new THREE.Group();sets.home=g;scene.add(g);
-  box(30,.1,30,'#c9a77a',0,-.05,0,g).receiveShadow=true;box(30,8,.2,'#f3ead8',0,4,-3,g).receiveShadow=true;
-  box(2.4,1.4,.06,'#9fd3ff',-2.6,2.8,-2.88,g);box(2.6,.12,.2,'#ffffff',-2.6,2.05,-2.85,g);
-  const sofa=new THREE.Group();sofa.position.set(-1.3,0,-.6);g.add(sofa);box(2.6,.5,1.0,'#2a6f97',0,.35,0,sofa);box(2.6,.9,.3,'#245f82',0,.85,-.4,sofa);box(.3,.75,1.0,'#245f82',-1.3,.55,0,sofa);box(.3,.75,1.0,'#245f82',1.3,.55,0,sofa);
-  box(.9,.45,.6,'#8a5a32',.6,.22,1.0,g);cyl(.06,.06,1.8,8,'#333',-3.3,.9,-1.4,g);const lamp=cyl(.3,.45,.45,16,'#fff1c4',-3.3,1.9,-1.4,g);
+  dio(g,8,5.6,0,-.3,'#c9a77a');box(8,4.2,.2,'#f3ead8',0,2.1,-3,g).receiveShadow=true;box(8.1,.14,.26,GOLD,0,4.25,-3,g);
+  box(2.0,1.3,.06,'#9fd3ff',-2.2,2.7,-2.88,g);box(2.2,.12,.2,'#ffffff',-2.2,2.0,-2.85,g);
+  const sofa=new THREE.Group();sofa.position.set(-1.3,0,-.9);g.add(sofa);box(2.6,.5,1.0,'#2a6f97',0,.35,0,sofa);box(2.6,.9,.3,'#245f82',0,.85,-.4,sofa);box(.3,.75,1.0,'#245f82',-1.3,.55,0,sofa);box(.3,.75,1.0,'#245f82',1.3,.55,0,sofa);
+  box(.9,.45,.6,'#8a5a32',.4,.22,.9,g);cyl(.06,.06,1.8,8,'#333',-3.1,.9,-1.6,g);const lamp=cyl(.3,.45,.45,16,'#fff1c4',-3.1,1.9,-1.6,g);
   const cust=makePerson({skin:'#8d5a3b',shirt:'#e76f51',sarong:'#2b2d42'});cust.scale.setScalar(.82);cust.position.set(-1.3,.12,-.45);g.add(cust);
   const cPh=makeReelPhone(ownerVidTex(2));cPh.scale.setScalar(.22);g.add(cPh);
   const feed=[0,1,2,3].map(v=>{const p=makeReelPhone(ownerVidTex(v));g.add(p);return p;});
-  const plant=makeTree(.6,7);plant.position.set(2.8,0,-2.2);g.add(plant);
+  const plant=makeTree(.6,7);plant.position.set(2.9,0,-2.3);g.add(plant);
   g.userData={cust,cPh,feed};
   g.traverse(m=>{if(m.isMesh){m.castShadow=true;m.receiveShadow=true}});}
 // --- REC (owner recording an educational video)
 {const g=new THREE.Group();sets.rec=g;scene.add(g);
-  box(30,.1,30,'#b08d66',0,-.05,0,g).receiveShadow=true;box(30,8,.2,'#e8eef6',0,4,-2.6,g).receiveShadow=true;
+  dio(g,8,5.6,0,0,'#b08d66');box(8,4.4,.2,'#e8eef6',0,2.2,-2.6,g).receiveShadow=true;box(8.1,.14,.26,GOLD,0,4.45,-2.6,g);
   const gc=['#e63946','#2a9d8f','#f4a261','#457b9d','#e9c46a','#8ab17d'];
   for(let s=0;s<3;s++){box(4.6,.07,.5,'#6e4a2c',0,1.2+s*.75,-2.25,g);for(let k=0;k<7;k++)productBox(g,-1.9+k*.63,1.2+s*.75+.25,-2.25,gc[(k+s)%6],.62);}
   box(2.6,.1,1.0,'#6e4a2c',0,1.0,-.4,g);for(const x of[-1.2,1.2])box(.08,1.0,.9,'#5a3a22',x,.5,-.4,g);
@@ -516,7 +522,7 @@ function phonesOff(){PH.forEach(p=>p.visible=false);}
   g.userData={hs,spark};}
 for(const k in sets)sets[k].visible=false;
 // ================= scenes
-for(let i=1;i<11;i++)SFX.push({t:S[i]-.3,n:'whoosh'});
+for(let i=1;i<11;i++)SFX.push({t:S[i]-.12,n:'whoosh'});
 function tagV(id,v,s,html,c,dx=0,dy=0){tagSet(id,html,c);tagAt(id,v,s,dx,dy);}
 function xAt(id,v,s){const [x,y]=proj(v);popAt(id,clamp(x-75,95,835),clamp(y-75,450,1200),s);}
 function faceTo(p,tx,tz){return Math.atan2(tx-p.position.x,tz-p.position.z);}
@@ -545,7 +551,7 @@ const scenesFn=[
   pillAt('p4','▶ முகநூல் வீடியோக்கள்','g',95,930,prog(T,Q(2,5.6),Q(2,5.95)));
 },
 // 2 NOT JUST AN AD -> PERSONAL IDENTITY -> PERSONAL BRANDING
-(L,D,T)=>{const g=sets.plaza;g.visible=true;sets.ph.visible=true;phonesOff();DAY();shadowBig(false);const u=g.userData;
+(L,D,T)=>{const g=sets.plaza;g.visible=true;sets.ph.visible=true;phonesOff();DIO();shadowBig(false);const u=g.userData;
   const tB=Q(3,2.0)-S[2],tC=Q(3,6.4)-S[2];
   camPath(L,[[0,V(-3.0,3.2,10.8),V(-3.6,2.75,-.6)],[tB-.5,V(-3.7,3.0,10.2),V(-3.6,2.7,-.6)],[tB+.4,V(3.0,2.9,9.0),V(3.2,1.95,0)],[tC-.2,V(3.4,2.7,8.4),V(3.2,1.95,0)],[tC+.7,V(3.2,5.2,12.5),V(3.2,1.5,0)],[D,V(3.2,5.4,13.0),V(3.2,1.5,0)]]);
   const P=PH[1];P.visible=true;P.scale.setScalar(1.0);P.position.set(3.2,1.45+Math.sin(L*1.5)*.05,-.2);P.rotation.set(0,Math.sin(L*.8)*.12,0);phoneProg(P,L*.2);
@@ -559,13 +565,12 @@ const scenesFn=[
   const tq=prog(T,Q(3,6.6),Q(3,7.1));sh('ttl',clamp(tq*2),`scale(${Math.max(.001,eb(tq))})`);
 },
 // 3 HOW DOES IT HELP? TWO COMPANIES, SAME PRODUCTS
-(L,D,T)=>{const g=sets.street;g.visible=true;DAY();shadowBig(false);const u=g.userData;
+(L,D,T)=>{const g=sets.street;g.visible=true;DIO();shadowBig(false);const u=g.userData;
   u.owner.visible=false;u.oPh.visible=false;u.star.visible=false;u.hero.visible=false;u.hPh.visible=false;hideList(u.hearts);u.gg.visible=false;
   u.cust.forEach((p,k)=>{const dir=k%2?1:-1;const x=((T*.9*dir+k*3.1)%16+16)%16-8;personAt(p,x,k%2?5.6:4.8,dir>0?Math.PI/2:-Math.PI/2,T+k,true);});
   const t1=Q(4,2.7)-S[3];
   camPath(L,[[0,V(0,12.5,19),V(0,1.2,0)],[t1-.3,V(0,11.5,18.5),V(0,1.4,0)],[t1+.5,V(-1.2,3.8,19.5),V(0,2.05,0)],[D,V(.8,3.6,18.8),V(0,2.05,0)]]);
-  const qb=prog(L,.2,.55)*(1-prog(L,t1-.3,t1));popAt('qb',465,560,qb);
-  pillAt('p1','📈 வணிக வளர்ச்சிக்கு எப்படி?','g','c',750,prog(L,.5,.85)*(1-prog(L,t1-.3,t1)));
+  kwAt('GROWTH<b>?</b>',prog(L,.25,.75)*(1-prog(L,t1-.35,t1-.05)),520);
   const sA=eb(prog(T,Q(4,3.4),Q(4,3.9))),sB=eb(prog(T,Q(4,3.9),Q(4,4.4)));u.A.scale.setScalar(Math.max(.001,lerp(.6,1,sA)));u.B.scale.setScalar(Math.max(.001,lerp(.6,1,sB)));
   u.A.position.y=(1-sA)*-.5;u.B.position.y=(1-sB)*-.5;
   const pq=k=>eb(prog(T,Q(4,5.0)+k*.15,Q(4,5.4)+k*.15));
@@ -577,7 +582,7 @@ const scenesFn=[
   pillAt('p2','📦 ஒரே வகையான பொருட்கள்','n','c',1180,prog(T,Q(4,5.5),Q(4,5.85)));
 },
 // 4 PRODUCTS ONLY vs PRODUCTS + KNOWN OWNER
-(L,D,T)=>{const g=sets.street;g.visible=true;DAY();shadowBig(false);const u=g.userData;
+(L,D,T)=>{const g=sets.street;g.visible=true;DIO();shadowBig(false);const u=g.userData;
   u.A.scale.setScalar(1);u.B.scale.setScalar(1);u.A.position.y=0;u.B.position.y=0;u.hero.visible=false;u.hPh.visible=false;u.gg.visible=false;
   [...u.prodA,...u.prodB].forEach((b,k)=>{b.scale.setScalar(.9);b.rotation.y=T*.8+k;b.position.y=3.7+Math.sin(T*2+k)*.08;});
   const tB=Q(5,4.2)-S[4];
@@ -591,10 +596,10 @@ const scenesFn=[
   heartsRise(u.hearts,T,Q(5,8.6),V(2.3,1.9,3.6),1.4);
   tagV('t1',V(-1.65,4.25,1.3),prog(L,.4,.8)*(1-prog(L,tB-.45,tB-.15)),'📦 தயாரிப்புகள் மட்டும்','');
   tagV('t2',V(.95,4.25,1.3),prog(T,Q(5,5.0),Q(5,5.4))*(1-prog(T,Q(5,7.5),Q(5,7.7))),'📦 தயாரிப்புகள்','');
-  tagV('t3',V(3.05,3.95,1.7),prog(T,Q(5,7.7),Q(5,8.1)),'👤 + உரிமையாளர்','n',0,-10);
+  kwAt('<b>RECOGNITION</b>',prog(T,Q(5,7.6),Q(5,8.1)));
 },
 // 5 WATCHING THE OWNER'S VIDEOS -> EXPERIENCE, QUALITY, SERVICE
-(L,D,T)=>{const g=sets.home;g.visible=true;setEnv('#f3ead8',14,40,1.05,1.6,V(3,8,6));shadowBig(false);const u=g.userData;
+(L,D,T)=>{const g=sets.home;g.visible=true;DIO();shadowBig(false);const u=g.userData;
   const c=u.cust;c.userData.armR.rotation.x=-1.25;c.userData.armL.rotation.x=-1.1;c.userData.head.rotation.x=.25;
   u.cPh.position.set(-1.15,1.32,.08);u.cPh.rotation.set(-.9,Math.PI,0);
   u.feed.forEach((p,k)=>{const c2=((L*.16+k/4)%1+1)%1;p.position.set(1.35+Math.sin(c2*Math.PI)*.25,.2+c2*4.2,.4);p.rotation.set(0,-.35,0);p.scale.setScalar(Math.max(.001,Math.sin(c2*Math.PI))*.95);phoneProg(p,L*.3+k*.2);});
@@ -604,7 +609,7 @@ const scenesFn=[
   [Q(6,3.3),Q(6,5.2),Q(6,6.1)].forEach((t0,k)=>{const r=UI('chk').querySelectorAll('.r')[k];const q=prog(T,t0,t0+.3);r.style.opacity=clamp(q*2);r.querySelector('.ok').style.transform=`scale(${Math.max(.001,eb(prog(T,t0+.2,t0+.5)))})`;});
   },
 // 6 NEED ARISES -> TRUSTED BUSINESS COMES TO MIND
-(L,D,T)=>{const g=sets.street;g.visible=true;DAY();shadowBig(false);const u=g.userData;
+(L,D,T)=>{const g=sets.street;g.visible=true;DIO();shadowBig(false);const u=g.userData;
   u.A.scale.setScalar(1);u.B.scale.setScalar(1);u.A.position.y=0;u.B.position.y=0;u.gg.visible=false;hideList(u.hearts);
   [...u.prodA,...u.prodB].forEach((b,k)=>{b.scale.setScalar(.9);b.rotation.y=T*.8+k;b.position.y=3.7+Math.sin(T*2+k)*.08;});
   const o=u.owner;o.visible=true;personAt(o,1.65,2.0,0,L,false);o.userData.armR.rotation.z=-.12;
@@ -612,17 +617,18 @@ const scenesFn=[
   const tw=Q(7,6.2),we=Q(7,8.6);const wq=prog(T,tw,we);const h=u.hero;h.visible=true;const hx=lerp(-4.6,.8,io(wq)),hz=lerp(3.2,2.6,io(wq));
   personAt(h,hx,hz,wq>0&&wq<1?Math.atan2(5.8,-.6):wq>=1?Math.atan2(.95,-.6):Math.sin(L*1.3)*.4,L,wq>0&&wq<1);
   u.hPh.visible=false;
-  const mq=eb(prog(T,Q(7,2.9),Q(7,3.3)))*(1-prog(T,tw-.2,tw+.2));const P=u.oPh;P.visible=mq>0.001;P.scale.setScalar(Math.max(.001,mq)*.85);P.position.set(hx+.05,3.35+Math.sin(L*1.8)*.06,hz);P.rotation.set(0,.1,0);phoneProg(P,L*.25);
+  const mq=eb(prog(T,Q(7,2.9),Q(7,3.3)))*(1-prog(T,Q(7,4.3),Q(7,4.7)));const P=u.oPh;P.visible=mq>0.001;P.scale.setScalar(Math.max(.001,mq)*.85);P.position.set(hx+.05,3.35+Math.sin(L*1.8)*.06,hz);P.rotation.set(0,.1,0);phoneProg(P,L*.25);
   const sq=prog(T,Q(7,7.0),Q(7,7.5));u.star.visible=mq>.001||sq>0;
   if(mq>.001){u.star.position.set(hx+.05,3.35,hz-.08);u.star.scale.set(1,1.45,1).multiplyScalar(Math.max(.001,mq));}
   else{u.star.position.set(1.65,2.45,1.25);u.star.rotation.set(0,0,0);u.star.scale.set(2.0,.5,1).multiplyScalar(Math.max(.001,eb(sq))*(1+.04*Math.sin(L*5)));}
   camPath(L,[[0,V(-3.4,3.0,12.8),V(-4.2,2.35,2.8)],[tw-S[6]-.3,V(-3.8,3.1,12.2),V(-4.2,2.45,2.8)],[we-S[6],V(-.8,3.3,15.0),V(-.2,2.05,1.0)],[D,V(-.2,3.2,14.6),V(.2,2.05,1.0)]]);
   tagV('t1',V(hx,2.25,hz),prog(T,Q(7,.3),Q(7,.7))*(1-prog(T,Q(7,2.7),Q(7,2.9))),'🛒 ஒரு பொருள் தேவை!','');
-  const t2s=prog(T,Q(7,3.1),Q(7,3.5))*(1-prog(T,tw-.3,tw));tagV('t2',V(hx,4.25,hz),t2s,T<Q(7,4.6)?'💭 ஏற்கனவே அறிமுகமான':'🤝 நம்பிக்கையான வணிகம்','n');
+  const t2s=prog(T,Q(7,3.1),Q(7,3.5))*(1-prog(T,Q(7,4.3),Q(7,4.55)));tagV('t2',V(hx,4.25,hz),t2s,'💭 ஏற்கனவே அறிமுகமான','n');
+  kwAt('<b>TRUST</b>',prog(T,Q(7,4.6),Q(7,5.1))*(1-prog(T,Q(7,7.0),Q(7,7.3))));
   tagV('t3',V(1.65,3.0,1.25),prog(T,Q(7,7.3),Q(7,7.7)),'⭐ நினைவுக்கு வரும் வணிகம்','n');
 },
 // 7 NEW CUSTOMERS, STRONGER RELATIONSHIPS, GOODWILL
-(L,D,T)=>{const g=sets.street;g.visible=true;DAY();shadowBig(false);const u=g.userData;
+(L,D,T)=>{const g=sets.street;g.visible=true;DIO();shadowBig(false);const u=g.userData;
   u.A.scale.setScalar(1);u.B.scale.setScalar(1);u.A.position.y=0;u.B.position.y=0;u.oPh.visible=false;u.hero.visible=false;
   [...u.prodA,...u.prodB].forEach((b,k)=>{b.scale.setScalar(.9);b.rotation.y=T*.8+k;b.position.y=3.7+Math.sin(T*2+k)*.08;});
   u.star.visible=true;u.star.position.set(1.65,2.45,1.25);u.star.rotation.set(0,0,0);u.star.scale.set(2.0,.5,1).multiplyScalar(1+.04*Math.sin(L*5));
@@ -633,13 +639,12 @@ const scenesFn=[
   const gq=prog(T,Q(8,5.6),Q(8,8.6));u.gg.visible=true;const fh=lerp(.15,2.45,eo(gq));u.fillG.scale.y=fh;u.fillG.position.y=.25+fh/2;u.gStar.position.y=.25+fh+.45;u.gStar.scale.setScalar(Math.max(.001,eb(prog(T,Q(8,6.6),Q(8,7.0))))*.7);
   heartsRise(u.hearts,T,Q(8,2.6),V(1.65,1.9,3.0),1.5);
   camPath(L,[[0,V(-.6,4.4,13.5),V(1.6,1.6,1.5)],[Q(8,5.4)-S[7],V(1.0,3.6,12.0),V(2.4,1.7,1.5)],[D,V(2.2,3.3,11.0),V(2.9,1.8,1.4)]]);
-  pillAt('p1','👥 புதிய வாடிக்கையாளர்கள்','',95,470,prog(T,Q(8,.5),Q(8,.85)));
-  pillAt('p2','🤝 உறவு வலுப்படும்','',95,580,prog(T,Q(8,2.8),Q(8,3.15)));
-  pillAt('p3','⭐ Goodwill ↑','g',95,690,prog(T,Q(8,6.6),Q(8,6.95)));
-  tagV('t1',V(4.1,4.2,1.6),prog(T,Q(8,6.8),Q(8,7.2)),'GOODWILL','n');
+  pillAt('p1','👥 புதிய வாடிக்கையாளர்கள்','',95,470,prog(T,Q(8,.5),Q(8,.85))*(1-prog(T,Q(8,6.1),Q(8,6.35))));
+  pillAt('p2','🤝 உறவு வலுப்படும்','',95,580,prog(T,Q(8,2.8),Q(8,3.15))*(1-prog(T,Q(8,6.1),Q(8,6.35))));
+  kwAt('<b>GOODWILL</b>',prog(T,Q(8,6.5),Q(8,7.0)));
 },
 // 8 OWNER RECORDING EDUCATIONAL VIDEOS
-(L,D,T)=>{const g=sets.rec;g.visible=true;setEnv('#e8eef6',14,40,1.0,1.7,V(3,8,6));shadowBig(false);const u=g.userData;sets.ph.visible=true;phonesOff();
+(L,D,T)=>{const g=sets.rec;g.visible=true;DIO();shadowBig(false);const u=g.userData;sets.ph.visible=true;phonesOff();
   const o=u.owner;personAt(o,0,-1.25,0,L,false);const talk=Math.sin(L*3.2);o.userData.armR.rotation.x=-.5+talk*.25;o.userData.armR.rotation.z=-.2;o.userData.armL.rotation.x=-.3-Math.sin(L*2.1)*.2;o.userData.head.rotation.y=Math.sin(L*1.3)*.2;
   u.ringL.material.emissiveIntensity=1.3+.3*Math.sin(L*4);
   const tP=Q(9,4.4)-S[8],tR=Q(9,10.7)-S[8];
@@ -653,6 +658,7 @@ const scenesFn=[
   pillAt('p3','✨ சிறப்பம்சங்கள்','',95,680,prog(T,Q(9,7.2),Q(9,7.55))*off);
   pillAt('p4','💡 ஆலோசனைகள்','g',95,790,prog(T,Q(9,9.3),Q(9,9.65))*off);
   if(T>Q(9,10.4)){PH.forEach((p,k)=>{p.visible=true;const q=eb(prog(T,Q(9,10.6)+k*.1,Q(9,11.1)+k*.1));const a=(k-2.5)*.42;p.scale.setScalar(Math.max(.001,q)*.75);p.position.set(Math.sin(a)*4.2,3.3+Math.cos(k*1.7)*.25+Math.sin(L*1.5+k)*.05,-.6+Math.cos(a)*1.2-1.2);p.rotation.set(0,-a*.6,0);phoneProg(p,L*.2+k*.17);});}
+  kwAt('<b>CONSISTENCY</b>',prog(T,Q(9,11.0),Q(9,11.5)));
   pillAt('p5','📱 தொடர்ச்சியாகப் பகிருங்கள்','g','c',1180,prog(T,Q(9,11.0),Q(9,11.35)));
 },
 // 9 RECOGNITION -> TRUST -> ENQUIRIES -> SALES -> GOODWILL, then the final message
@@ -671,7 +677,7 @@ const scenesFn=[
     sh('fin',1);[['fk',Q(10,6.3)],['fa',Q(10,6.9)],['fbb',Q(10,10.2)],['fcc',Q(10,13.6)]].forEach(([id,t0])=>{const q=prog(T,t0,t0+.45);const e=UI(id);e.style.opacity=clamp(q*2);e.style.transform=id==='fcc'?`scale(${Math.max(.001,eb(q))*(1+.03*Math.sin(L*6)*(q>=1?1:0))})`:`translateY(${(1-eo(q))*30}px)`;});}
 },
 // 10 END CARD
-(L,D,T)=>{const g=sets.cta;g.visible=true;setEnv('#0B192C',6,16,.9,2.2,V(3,6,8));shadowBig(false);rim.intensity=22;rim.position.set(0,1,-2);const u=g.userData;
+(L,D,T)=>{const g=sets.cta;g.visible=true;sets.studio.visible=false;setEnv('#0B192C',6,16,.9,2.2,V(3,6,8));shadowBig(false);rim.intensity=22;rim.position.set(0,1,-2);const u=g.userData;
   u.hs.forEach(p=>{const s=p.userData.s;let y=s[1]+L*s[4];y=((y+6)%12+12)%12-6;p.position.set(s[0],y,s[2]);p.rotation.set(Math.sin(L*.5+s[3])*.4,L*.6+s[3],0);});
   animSpark(u.spark,L);
   look(V(0,0,8),V(0,0,0));
@@ -690,12 +696,12 @@ SFX.push({t:.15,n:'impact'},{t:.4,n:'shimmer'},{t:.95,n:'pop'},{t:1.85,n:'hit'})
 for(let k=0;k<6;k++)SFX.push({t:.3+k*.12,n:'tick'});
 SFX.push({t:Q(2,2.2),n:'pop'},{t:Q(2,3.0),n:'swoosh2'},{t:Q(2,3.3),n:'pop'},{t:Q(2,4.4),n:'pop'},{t:Q(2,5.6),n:'ding'},{t:Q(2,5.9),n:'swoosh2'});
 SFX.push({t:S[2]+.3,n:'pop'},{t:Q(3,1.2),n:'stamp'},{t:Q(3,2.0),n:'swoosh2'},{t:Q(3,2.4),n:'shimmer'},{t:Q(3,3.0),n:'pop'},{t:Q(3,3.4),n:'notif'},{t:Q(3,6.6),n:'impact'},{t:Q(3,6.7),n:'shimmer'});
-SFX.push({t:S[3]+.2,n:'boing'},{t:S[3]+.5,n:'pop'},{t:Q(4,2.7),n:'swoosh2'},{t:Q(4,3.4),n:'pop'},{t:Q(4,3.9),n:'pop'},{t:Q(4,4.0),n:'tick'},{t:Q(4,4.3),n:'tick'},{t:Q(4,5.0),n:'pop'},{t:Q(4,5.15),n:'pop'},{t:Q(4,5.3),n:'pop'},{t:Q(4,5.6),n:'ding'});
-SFX.push({t:S[4]+.4,n:'pop'},{t:Q(5,4.2),n:'swoosh2'},{t:Q(5,5.0),n:'pop'},{t:Q(5,7.4),n:'shimmer'},{t:Q(5,7.7),n:'pop'},{t:Q(5,8.6),n:'notif'},{t:Q(5,9.2),n:'pop'});
+SFX.push({t:S[3]+.25,n:'hit'},{t:S[3]+.5,n:'pop'},{t:Q(4,2.7),n:'swoosh2'},{t:Q(4,3.4),n:'pop'},{t:Q(4,3.9),n:'pop'},{t:Q(4,4.0),n:'tick'},{t:Q(4,4.3),n:'tick'},{t:Q(4,5.0),n:'pop'},{t:Q(4,5.15),n:'pop'},{t:Q(4,5.3),n:'pop'},{t:Q(4,5.6),n:'ding'});
+SFX.push({t:S[4]+.4,n:'pop'},{t:Q(5,4.2),n:'swoosh2'},{t:Q(5,5.0),n:'pop'},{t:Q(5,7.4),n:'shimmer'},{t:Q(5,7.6),n:'hit'},{t:Q(5,7.7),n:'pop'},{t:Q(5,8.6),n:'notif'},{t:Q(5,9.2),n:'pop'});
 SFX.push({t:Q(6,.4),n:'pop'},{t:Q(6,1.5),n:'swoosh2'},{t:Q(6,2.9),n:'pop'},{t:Q(6,3.5),n:'ding'},{t:Q(6,5.4),n:'ding'},{t:Q(6,6.3),n:'ding'},{t:Q(6,7.0),n:'shimmer'});
-SFX.push({t:Q(7,.3),n:'boing'},{t:Q(7,2.9),n:'shimmer'},{t:Q(7,3.1),n:'pop'},{t:Q(7,4.6),n:'pop'},{t:Q(7,6.2),n:'swoosh2'},{t:Q(7,7.0),n:'hit'},{t:Q(7,7.3),n:'ding'});
-SFX.push({t:Q(8,.5),n:'pop'},{t:Q(8,1.2),n:'notif'},{t:Q(8,2.8),n:'pop'},{t:Q(8,3.0),n:'msg'},{t:Q(8,5.6),n:'riser'},{t:Q(8,6.6),n:'pop'},{t:Q(8,6.9),n:'shimmer'});
-SFX.push({t:S[8]+.4,n:'click'},{t:Q(9,.5),n:'pop'},{t:Q(9,3.0),n:'stamp'},{t:Q(9,4.4),n:'swoosh2'},{t:Q(9,5.0),n:'pop'},{t:Q(9,6.4),n:'pop'},{t:Q(9,7.2),n:'pop'},{t:Q(9,9.3),n:'pop'},{t:Q(9,10.6),n:'shimmer'},{t:Q(9,11.0),n:'ding'});
+SFX.push({t:Q(7,.3),n:'notif'},{t:Q(7,2.9),n:'shimmer'},{t:Q(7,3.1),n:'pop'},{t:Q(7,4.6),n:'hit'},{t:Q(7,6.2),n:'swoosh2'},{t:Q(7,7.0),n:'hit'},{t:Q(7,7.3),n:'ding'});
+SFX.push({t:Q(8,.5),n:'pop'},{t:Q(8,1.2),n:'notif'},{t:Q(8,2.8),n:'pop'},{t:Q(8,3.0),n:'msg'},{t:Q(8,5.6),n:'riser'},{t:Q(8,6.5),n:'hit'},{t:Q(8,6.9),n:'shimmer'});
+SFX.push({t:S[8]+.4,n:'click'},{t:Q(9,.5),n:'pop'},{t:Q(9,3.0),n:'stamp'},{t:Q(9,4.4),n:'swoosh2'},{t:Q(9,5.0),n:'pop'},{t:Q(9,6.4),n:'pop'},{t:Q(9,7.2),n:'pop'},{t:Q(9,9.3),n:'pop'},{t:Q(9,10.6),n:'shimmer'},{t:Q(9,11.0),n:'hit'});
 [.25,1.15,2.05,2.95,3.85].forEach((x,k)=>SFX.push({t:S[9]+x,n:'pop'},{t:S[9]+x+.3,n:'tick'}));
 SFX.push({t:S[9]+1.0,n:'riser'},{t:Q(10,3.0),n:'ding'},{t:Q(10,6.15),n:'swoosh2'},{t:Q(10,6.3),n:'impact'},{t:Q(10,6.9),n:'pop'},{t:Q(10,10.2),n:'pop'},{t:Q(10,13.6),n:'hit'},{t:Q(10,13.7),n:'shimmer'});
 SFX.push({t:ENDCARD+.2,n:'shimmer'},{t:ENDCARD+.6,n:'hit'},{t:ENDCARD+2.2,n:'pop'},{t:Q(11,4.6),n:'click'},{t:Q(11,4.75),n:'ding'});
@@ -710,20 +716,23 @@ function drawWave(t){const lv=TL.level;const f=Math.floor(t*30);const v=lv[Math.
     wv.strokeStyle=k%2?'rgba(255,201,74,'+(.55+vv*.45)+')':'rgba(255,255,255,'+(.45+vv*.5)+')';wv.lineWidth=4;
     wv.beginPath();wv.moveTo(120+Math.cos(a)*r0,120+Math.sin(a)*r0);wv.lineTo(120+Math.cos(a)*r1,120+Math.sin(a)*r1);wv.stroke();}
   wv.strokeStyle=`rgba(255,201,74,${.25+v*.5})`;wv.lineWidth=3;wv.beginPath();wv.arc(120,120,88+v*4,0,7);wv.stroke();}
+const trC=UI('tr'),trX=trC.getContext('2d'),glC=document.getElementById('c');
+function runScene(i,L,D,t){for(const id of managed)sh(id,0);UI('cta').style.opacity=0;
+  for(const k in sets)sets[k].visible=false;rim.intensity=0;rim.position.set(0,4,-3);sets.studio.visible=true;animSpark(sets.studio.userData.spark,t);
+  scenesFn[i](L,D,t);}
 window.renderAt=function(t){
-  for(const id of managed)sh(id,0);
-  UI('cta').style.opacity=0;
-  for(const k in sets)sets[k].visible=false;rim.intensity=0;rim.position.set(0,4,-3);
   let i=0;while(i<10&&t>=S[i+1])i++;
-  const L=t-S[i],D=S[i+1]-S[i];
-  scenesFn[i](L,D,t);
+  const L=t-S[i],D=S[i+1]-S[i];const TD=.8;
+  if(i>0&&L<TD){const Dp=S[i]-S[i-1];runScene(i-1,Dp-.001,Dp,S[i]-.001);renderer.render(scene,camera);trX.drawImage(glC,0,0);
+    const p=io(L/TD);trC.style.opacity=1-p;trC.style.transform=`scale(${1+.22*p})`;trC.style.filter=`blur(${p*12}px) brightness(${1+p*.35})`;}
+  else trC.style.opacity=0;
+  runScene(i,L,D,t);
   const endc=t>=ENDCARD;
   if(!endc){const q=eo(prog(t,.3,.9))*(1-prog(t,ENDCARD-.3,ENDCARD));const lv=TL.level[Math.floor(t*30)]||0;
     sh('pc',q,`scale(${Math.max(.001,lerp(.5,1,eb(prog(t,.3,.9)))*(1+lv*.025))})`);sh('pcn',q,`translateX(${(1-q)*60}px)`);drawWave(t);}
   const c=subFor(t);
   if(c){const b=UI('sub').querySelector('.box');if(lastSub!==c){b.innerHTML=c.text.replace(/([A-Za-z0-9][A-Za-z0-9.]*(?:[ ,]+[A-Za-z0-9][A-Za-z0-9.]*)*)/g,'<span class="en">$1</span>');lastSub=c;}
     const q=prog(t,c.a,c.a+.15)*(1-prog(t,c.b-.12,c.b));sh('sub',q,`translateY(${(1-q)*20}px) scale(${lerp(.94,1,q)})`);}
-  for(let k=1;k<11;k++){const p=prog(t,S[k]-.3,S[k]+.3);if(p>0&&p<1){const x=lerp(-2700,1180,io(p));sh('wipe',1,`translateX(${x}px) skewX(-12deg)`);}}
   renderer.render(scene,camera);
 };
 window.READY=true;window.TOTAL=TL.total;
