@@ -3,3 +3,4 @@ frames_test/
 build/video_noaudio.mp4
 build/mix.wav
 build/mix_norm.wav
+build/render.log
