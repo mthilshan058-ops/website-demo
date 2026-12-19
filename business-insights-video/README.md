@@ -9,6 +9,7 @@
 | 05 | வணிக வளர்ச்சிக்கு Personal Branding ஏன் முக்கியம்? (PERSONAL BRANDING) | `episodes/05-personal-branding/BusinessInsights_EP05_PersonalBranding_FINAL.mp4` |
 | 06 | வீட்டில் தயாரிக்கும் Cake ஐ ஒரு Supermarket Brand ஆக மாற்றலாம்! (CAKE BRAND) | `episodes/06-cake-brand/BusinessInsights_EP06_CakeBrand_FINAL.mp4` |
 | 07 | விலையைக் குறைக்காமல் விற்பனையைக் கூட்டலாமா? (AKKARAIPATTU BREAKFAST PACK) | `episodes/07-akkaraipattu-breakfast-pack/BusinessInsights_EP07_AkkaraipattuBreakfastPack_FINAL.mp4` |
+| 08 | விற்பனை இருக்கிறது, லாபம் எங்கே? (BUSINESS vs FAMILY MONEY) | `episodes/08-business-vs-family-money/BusinessInsights_EP08_BusinessVsFamilyMoney_FINAL.mp4` |
 
 - **House style for every episode:** [`SERIES_GUIDE.md`](SERIES_GUIDE.md)
 - **Production template:** `template/` (run `npm i`, then follow the "How to make a new episode" section of the guide)
@@ -55,4 +56,10 @@
 - Shop-board text (இடியப்பம் · முட்டைக் கறி, "−20 ரூபா!", BREAKFAST PACK) is painted onto the blank boards in code; the pack contents appear as a gold pill inside the safe zone, because the painted board sits under the presenter circle.
 - Opens and closes with the full-screen presenter (SERIES_GUIDE §0); an "AKKARAIPATTU · அக்கரைப்பற்று · அம்பாறை" location title over the establishing shot; CTA with a typed comment "எங்க ஊரிலும் இருக்கு!" and a Share pill; a navy end card.
 - Length 74.4 s. The voice is 8 Murugan segments at `TEMPO=1.10`. Captions are timed in proportion to the characters (no word timestamps). The music is calmer (88 bpm, soft percussion).
+
+### Episode 08 differences
+- Same painted storytelling pipeline as EP07 (6 user-made paintings in `source/assets/scenes/`, Ken Burns, crossfades and light effects), set in a **modern** Akkaraipattu town: the user asked for a developed main road and a modern bakery, not a village.
+- Narration in **formal, professional Tamil** (the user's request), Murugan voice at `TEMPO=1.15` to keep the video under 75 s (74.95 s).
+- Pop-up labels appear on the spoken words (household spending items, "லாபம் எங்கே?", the three changes, the three results). In the last two story scenes they sit lower so they don't cover the characters' faces.
+- The bakery name "RIYAS BAKERY" is painted onto the blank shop sign. The characters and the bakery are invented.
 

@@ -289,7 +289,7 @@ const SC={
    boards:[]},
  B:{z:[1.0,1.1],f:[[.5,.5],[.3,.72]],sun:null,birds:0,steam:[],lamps:[[367,175],[530,265],[622,298]],heads:[[705,598],[790,575]],boards:[]},
  C:{z:[1.0,1.12],f:[[.5,.5],[.5,.55]],sun:null,birds:0,steam:[[275,690]],lamps:[[45,450],[415,445],[580,185]],heads:[],boards:[]},
- D:{z:[1.0,1.1],f:[[.5,.5],[.5,.55]],sun:null,birds:0,steam:[],lamps:[],heads:[],boards:[]},
+ D:{z:[1.0,1.1],f:[[.5,.48],[.45,.58]],sun:null,birds:0,steam:[[430,380]],lamps:[[367,175],[530,250],[620,295]],heads:[[430,435],[430,510]],boards:[]},
 };
 // pop-up labels per scene (appear on the spoken word)
 const TAGS=[
@@ -365,7 +365,7 @@ window.renderAt=function(t){
   {const eq=prog(t,ENDC-.1,ENDC+.5);if(eq>0){g.fillStyle=`rgba(11,25,44,${.9*eq})`;g.fillRect(0,0,1080,1920);const gr=g.createRadialGradient(540,700,0,540,700,700);gr.addColorStop(0,`rgba(255,201,74,${.18*eq})`);gr.addColorStop(1,'rgba(255,201,74,0)');g.fillStyle=gr;g.fillRect(0,0,1080,1920);}}
   // location title over E
   const kq=prog(t,S[1]+.2,S[1]+.7)*(1-prog(t,S[2]+.1,S[2]+.5));sh('kw',kq,`translateY(${(1-eo(kq))*30}px)`);UI('kw').querySelector('.w').style.letterSpacing=lerp(20,6,eo(kq))+'px';
-  {const sc=sceneAt(t);let any=0;TAGS.forEach(g=>{const end=S[g.sc+1];const q=(sc===g.sc||(t>=g.t0&&t<end))?prog(t,g.t0,g.t0+.35)*(1-prog(t,end-.35,end)):0;g.el.style.opacity=clamp(q*2);g.el.style.transform=`translateX(${(1-eo(q))*-60}px) scale(${Math.max(.001,lerp(.8,1,eb(q)))})`;g.el.style.display=q>0?'block':'none';if(q>0)any=1;});tagBox.style.opacity=any?1:0;}
+  {const sc=sceneAt(t);let any=0;TAGS.forEach(g=>{const end=S[g.sc+1];const q=(sc===g.sc||(t>=g.t0&&t<end))?prog(t,g.t0,g.t0+.35)*(1-prog(t,end-.35,end)):0;g.el.style.opacity=clamp(q*2);g.el.style.transform=`translateX(${(1-eo(q))*-60}px) scale(${Math.max(.001,lerp(.8,1,eb(q)))})`;g.el.style.display=q>0?'block':'none';if(q>0)any=1;});tagBox.style.opacity=any?1:0;tagBox.style.top=(sc>=5?1060:470)+'px';}
   const pq=presView(t);
   const endc=t>=ENDC;endCard(t);
   if(!endc){const q=prog(t,S[1]-.3,S[1]+.3)*(1-prog(t,ENDC-.3,ENDC));const lv=TL.level[Math.floor(t*30)]||0;const q2=q*(1-pq);
