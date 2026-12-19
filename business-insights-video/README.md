@@ -6,6 +6,7 @@
 | 02 | HOME-BASED CLOUD KITCHEN: வீட்டிலிருந்தே ஒரு வணிகம்! | `episodes/02-home-cloud-kitchen/BusinessInsights_EP02_HomeCloudKitchen_FINAL.mp4` |
 | 03 | சிறு வணிகங்கள் வளர்ச்சியடையாமல் இருப்பதற்கான 5 காரணங்கள்! | `episodes/03-five-reasons-growth/BusinessInsights_EP03_FiveReasonsGrowth_FINAL.mp4` |
 | 04 | சொந்தமாக ஒரு வீடுகூட இல்லாமல் House Rental Business! (HOUSE RENTAL BROKERAGE) | `episodes/04-house-rental-brokerage/BusinessInsights_EP04_HouseRentalBrokerage_FINAL.mp4` |
+| 05 | வணிக வளர்ச்சிக்கு Personal Branding ஏன் முக்கியம்? (PERSONAL BRANDING) | `episodes/05-personal-branding/BusinessInsights_EP05_PersonalBranding_FINAL.mp4` |
 
 - **House style for every episode:** [`SERIES_GUIDE.md`](SERIES_GUIDE.md)
 - **Production template:** `template/` (run `npm i`, then follow the "How to make a new episode" section of the guide)
@@ -28,3 +29,9 @@
 - Same top-right round presenter with the waveform ring as EP03, kept inside the Reels safe zone.
 - Scenes: aerial miniature Colombo hook, tenants and owners searching, owners → your business → tenants model, Sri Lanka map with remote work, collecting property details (checklist), website and phone (filters, listings, map search, WhatsApp), Facebook Page Reels and the customer journey, viewing, agreement and commission, no office or app needed, registration and expansion to Kandy, Galle and Jaffna, the business-model finale, then the series end card with a "HOUSE RENTAL BROKERAGE" tag.
 - The website and Facebook Page brand "VeeduLink Rentals" is invented. No rent or commission amounts are shown.
+
+### Episode 05 differences
+- Length about 106 s (the user's brief asked for about 90 s). The voice is sped up 10% (`TEMPO=1.10`), as in EP04, and every word of the user's script is kept. 15 script paragraphs in 11 voice segments = 11 scenes.
+- The six business-owner screenshots the user supplied (`source/assets/owners/o1–o6.jpg`) are only cropped to the video area and scaled: the phone status bar and the Facebook names, counts, captions and buttons are removed, and the faces are not altered. They are shown inside floating 3D phone frames with a generic Reels interface (no names and no numbers). They appear in the hook, in the "owners speaking on Facebook videos" close-ups, as the personal-identity example, around the recording owner, and in the finale.
+- The two-company comparison uses invented shops ("NOVA MART" and "STAR MART") and an illustrated, invented owner, so no real owner is tied to made-up results. No sales figures are shown.
+- Scenes: reel carousel hook; owner reels close-ups; "not just an ad" billboard vs personal identity → PERSONAL BRANDING title; two companies with the same products; products only vs products + a known owner; a customer watching the owner's videos (experience, quality and service checklist); a need arises and the trusted business comes to mind; new customers, stronger relationships and a Goodwill gauge; an owner recording an educational video (knowledge, experience, features, advice); the Recognition → Trust → Enquiries → Sales → Goodwill chain; the final message; the series end card with a "PERSONAL BRANDING" tag.
