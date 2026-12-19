@@ -49,32 +49,10 @@ End card: BUSINESS INSIGHTS / Mohamed Thilshan Uwais / Follow for more Business 
 Make each picture **vertical 9:16**. Keep **all signs, boards, notebooks, bank books and phone screens blank**: I add the text in the video. If your app can animate ("image to video"), also make a 6–10 s clip with a **still camera** and the motion described; otherwise the still picture is fine.
 
 ### STYLE: paste at the start of every prompt
-> Warm hand-painted storybook illustration, rich gouache and digital painting, soft golden light, highly detailed, cinematic, vertical 9:16. Setting: Akkaraipattu, a coastal town in Ampara District, Eastern Province, Sri Lanka: a busy market road with small shops, red clay-tile and tin roofs, red public buses, auto three-wheelers, bicycles, coconut palms, simple homes with painted walls. People are Sri Lankan Muslims and Tamils: men in sarongs or trousers with shirts, some Muslim men with white caps, women in sarees or shalwar with head scarves, children in white school uniforms. Original characters, not real people. All signs, boards, notebooks, bank books and phone screens blank, with NO letters, numbers or logos. Keep the main action in the middle; calm space at the top and bottom.
+> Warm hand-painted storybook illustration, rich gouache and digital painting, soft golden light, highly detailed, cinematic, vertical 9:16. Setting: modern-day Akkaraipattu, a busy developed town in Ampara District, Eastern Province, Sri Lanka (not a village): a wide main road with modern two- and three-storey concrete commercial buildings, glass shop fronts, bright shop signboards (blank), banks, mobile-phone shops, supermarkets and textile showrooms, street lights, cars, vans, motorbikes, auto three-wheelers and red buses, a few coconut palms between the buildings and a mosque minaret in the distance. People are Sri Lankan Muslims and Tamils in modern everyday clothes: men in shirts with trousers or sarongs, some with white caps, women in sarees, abayas or shalwar with head scarves, children in white school uniforms. Original characters, not real people. All signs, boards, notebooks, bank books and phone screens blank, with NO letters, numbers or logos. Keep the main action in the middle; calm space at the top and bottom.
 
 ### CHARACTERS: keep the same in every image
-> RIYAS NANA: a hard-working Sri Lankan Muslim bakery owner in his late forties, short black beard with grey streaks, white prayer cap, white short-sleeved shirt, a dark-blue checked sarong and a cream apron.
+> RIYAS NANA: a hard-working Sri Lankan Muslim bakery owner in his late forties, short black beard with grey streaks, white prayer cap, white short-sleeved shirt, dark-blue trousers and a cream apron.
 > AYSHA: his daughter, about twenty, a university student, a lavender head scarf, a simple long dress, a backpack and glasses.
 
-**E_market_road.jpg: establishing (line 1)**
-STYLE + "Early morning on Akkaraipattu Market Road: a small bakery with a glass display case full of buns, bread loaves, short eats and cakes, warm light spilling out, steam rising from fresh bread, customers queuing, a red bus and three-wheelers on the road, coconut palms and a mosque minaret behind."
-*Motion:* steam from the bread, people walking, a bus passing.
-
-**A1_busy_bakery.jpg: full drawer (line 1)**
-STYLE + RIYAS NANA + "Inside the busy bakery at the counter: Riyas Nana happily hands a bag of bread to a customer while the wooden cash drawer is open and full of notes. Trays of fresh buns and cakes behind him, a blank board on the wall."
-*Motion:* customers coming and going, notes going into the drawer, Riyas Nana smiling.
-
-**A2_taking_money.jpg: money for home (line 2)**
-STYLE + RIYAS NANA + "Same counter. Riyas Nana pulls notes out of the cash drawer and hands them to his wife in a head scarf holding a shopping bag and a list, while two schoolchildren in white uniforms wait with their hands out. He looks a little uneasy."
-*Motion:* notes being handed over again and again, the children skipping.
-
-**B_month_end.jpg: the empty drawer (line 3)**
-STYLE + RIYAS NANA + "Night at the closed bakery, a single hanging bulb. Riyas Nana stares at an almost empty cash drawer, confused and worried, scratching his head. A flour supplier stands at the door beside a stack of white flour sacks, waiting with an open hand."
-*Motion:* the bulb swinging gently, the supplier tapping his foot, Riyas Nana sighing.
-
-**C_daughter_advice.jpg: the new system (lines 4–5)**
-STYLE + RIYAS NANA + AYSHA + "At the family dining table at home in the evening, Aysha explains with a smile, pointing to a blank open notebook. On the table: two separate envelopes, a blank bank book, a calculator and a pen. Riyas Nana listens carefully and nods, a cup of tea in his hand."
-*Motion:* Aysha pointing and writing, Riyas Nana nodding, steam from the tea.
-
-**D_new_oven.jpg: three months later (line 6)**
-STYLE + RIYAS NANA + AYSHA + "Bright morning at the bakery. A shiny new large bakery oven being delivered and installed. Riyas Nana, smiling proudly, pays the happy flour supplier on time while Aysha stands beside him holding the notebook. Customers watch happily."
-*Motion:* the oven door opening, the supplier shaking hands, customers clapping.
+**The 6 ready-to-paste prompts are in `IMAGE_PROMPTS.txt`** (the modern-town version).
