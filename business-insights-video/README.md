@@ -8,6 +8,7 @@
 | 04 | சொந்தமாக ஒரு வீடுகூட இல்லாமல் House Rental Business! (HOUSE RENTAL BROKERAGE) | `episodes/04-house-rental-brokerage/BusinessInsights_EP04_HouseRentalBrokerage_FINAL.mp4` |
 | 05 | வணிக வளர்ச்சிக்கு Personal Branding ஏன் முக்கியம்? (PERSONAL BRANDING) | `episodes/05-personal-branding/BusinessInsights_EP05_PersonalBranding_FINAL.mp4` |
 | 06 | வீட்டில் தயாரிக்கும் Cake ஐ ஒரு Supermarket Brand ஆக மாற்றலாம்! (CAKE BRAND) | `episodes/06-cake-brand/BusinessInsights_EP06_CakeBrand_FINAL.mp4` |
+| 07 | விலையைக் குறைக்காமல் விற்பனையைக் கூட்டலாமா? (AKKARAIPATTU BREAKFAST PACK) | `episodes/07-akkaraipattu-breakfast-pack/BusinessInsights_EP07_AkkaraipattuBreakfastPack_FINAL.mp4` |
 
 - **House style for every episode:** [`SERIES_GUIDE.md`](SERIES_GUIDE.md)
 - **Production template:** `template/` (run `npm i`, then follow the "How to make a new episode" section of the guide)
@@ -47,3 +48,11 @@
 - Shelf life: the video shows "6 MONTHS?" as a question and "LAB TESTING" — no preservation method and no guaranteed shelf life is shown. No statistics, prices, course fees or training dates.
 - ITI and IDB are shown as plain text cards with only the names and website addresses from the brief (www.iti.lk, www.idb.gov.lk). No logos are used, because no verified official logo files were available.
 - Scenes: opening (presenter); home bakery with birthday, wedding and event orders and a dashed "orders only" boundary; the table turns into a supermarket bakery aisle; the aisle with Chocolate Cake, Butter Cake, Fruit Cake, Swiss Roll, Mini Cake and slices under different brands; "why not you?" (presenter); food-technology lab with the five topics; "6 MONTHS?" → lab testing; ITI and IDB cards and the four advice areas; HOME-BAKED CAKE → PACKAGED PRODUCT → COMMERCIAL BRAND with permits and quality tests; distribution to shops, supermarkets, cafés and wholesale; Traditional vs Commercial model comparison; home bakery → small cake factory → COMMERCIAL FOOD BRAND; Cake Maker → Food Manufacturer (presenter); CTA (presenter); end card with Share and Follow.
+
+### Episode 07 differences
+- **Painted storytelling style** (the user's sample reel): warm hand-painted scenes made by the user from `SCRIPT_AND_PROMPTS.md` (`source/assets/scenes/`), shown with slow Ken Burns moves and 0.9 s crossfades instead of 3D sets. The canvas adds subtle life on top of the paintings: rising steam, lamp and bus-headlight glow, birds, sun glow, golden dust and window light rays. The people in the paintings do not move; animated clips from an image-to-video tool can replace the stills later.
+- Story set in Akkaraipattu (Ampara District): the bus stand, two breakfast shops, buses to Kalmunai and Ampara, and paddy fields. The characters (Rafeek nana) and shops are invented, and the opposite shop is not named.
+- Shop-board text (இடியப்பம் · முட்டைக் கறி, "−20 ரூபா!", BREAKFAST PACK) is painted onto the blank boards in code; the pack contents appear as a gold pill inside the safe zone, because the painted board sits under the presenter circle.
+- Opens and closes with the full-screen presenter (SERIES_GUIDE §0); an "AKKARAIPATTU · அக்கரைப்பற்று · அம்பாறை" location title over the establishing shot; CTA with a typed comment "எங்க ஊரிலும் இருக்கு!" and a Share pill; a navy end card.
+- Length 74.4 s. The voice is 8 Murugan segments at `TEMPO=1.10`. Captions are timed in proportion to the characters (no word timestamps). The music is calmer (88 bpm, soft percussion).
+
