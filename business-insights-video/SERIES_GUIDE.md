@@ -5,6 +5,16 @@ Every new episode must look, sound and flow like this video. Change only the top
 
 ---
 
+## 0. Opening style (MANDATORY for every new episode, from the user's feedback)
+The user's watalappan "Brand ஆக மாற்ற முடியுமா?" reel gets the most reach, so every episode opens the same way:
+- The first 5–8 s: the presenter photo (`assets/presenter.jpg`, scaled and cropped only, face never altered) fills the screen in the navy podcast studio, with the microphone in the foreground.
+- A bold two-line Tamil headline at the top (inside the safe zone) with the key English word in a **yellow pill** (e.g. "Brand").
+- A small round inset beside the presenter showing the topic's product or example.
+- Large bold Tamil captions, 2–4 words at a time, in the lower-middle of the screen, with English words in a white highlight box.
+- The narration starts immediately: no logo animation or title slide.
+- Then the presenter moves into the small round podcast-host frame top-right (with the waveform ring) and the 3D story begins.
+- Return to the full-screen presenter for the closing message / CTA. Reference implementation: `episodes/05-personal-branding/source` (`#pv`, `presView`, `TL.chunks`).
+
 ## 1. Format
 | Item | Spec |
 |---|---|
