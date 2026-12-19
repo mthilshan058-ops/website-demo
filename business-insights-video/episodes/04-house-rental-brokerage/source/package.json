@@ -1,0 +1,10 @@
+{
+  "name": "business-insights-reel-template",
+  "private": true,
+  "description": "Renders Business Insights 9:16 animated reels (Three.js scenes captured frame-by-frame with Playwright).",
+  "dependencies": {
+    "three": "^0.187.0",
+    "@fontsource/noto-sans-tamil": "^5.0.0",
+    "@fontsource/poppins": "^5.0.0"
+  }
+}

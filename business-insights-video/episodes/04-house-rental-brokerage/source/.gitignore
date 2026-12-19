@@ -1,0 +1,8 @@
+node_modules/
+frames_test/
+build/video_noaudio.mp4
+build/mix.wav
+build/mix_norm.wav
+node_modules
+build/video_final_raw.mp4
+build/video_patched.mp4

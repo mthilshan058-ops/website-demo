@@ -5,6 +5,7 @@
 | 01 | ஒரே பொருள், இரண்டு விலைகள். ஏன்? (Value Addition) | `episodes/01-same-product-two-prices/BusinessInsights_EP01_SameProductTwoPrices_FINAL.mp4` |
 | 02 | HOME-BASED CLOUD KITCHEN: வீட்டிலிருந்தே ஒரு வணிகம்! | `episodes/02-home-cloud-kitchen/BusinessInsights_EP02_HomeCloudKitchen_FINAL.mp4` |
 | 03 | சிறு வணிகங்கள் வளர்ச்சியடையாமல் இருப்பதற்கான 5 காரணங்கள்! | `episodes/03-five-reasons-growth/BusinessInsights_EP03_FiveReasonsGrowth_FINAL.mp4` |
+| 04 | சொந்தமாக ஒரு வீடுகூட இல்லாமல் House Rental Business! (HOUSE RENTAL BROKERAGE) | `episodes/04-house-rental-brokerage/BusinessInsights_EP04_HouseRentalBrokerage_FINAL.mp4` |
 
 - **House style for every episode:** [`SERIES_GUIDE.md`](SERIES_GUIDE.md)
 - **Production template:** `template/` (run `npm i`, then follow the "How to make a new episode" section of the guide)
@@ -21,3 +22,9 @@
 - Each reason opens with a large animated number (01–05) that shrinks into a badge in the top-left corner.
 - All shop names are invented (Raja Stores, Nila Mart, Kavi's Spice House, Malar Cakes, Selvi Textiles, Ganesh Smart Mart). The dashboards show no figures, so no financial statistics are made up.
 - The last voice line (Follow) plays over the series end card; the hand taps "Follow" on the spoken word.
+
+### Episode 04 differences (approved by the user)
+- Length about 108 s (the user's brief asked for about 90 s); the user chose to speed the voice up 10% (`TEMPO=1.10`) and keep every word of the script. 15 script paragraphs in 11 voice segments = 11 scenes.
+- Same top-right round presenter with the waveform ring as EP03, kept inside the Reels safe zone.
+- Scenes: aerial miniature Colombo hook, tenants and owners searching, owners → your business → tenants model, Sri Lanka map with remote work, collecting property details (checklist), website and phone (filters, listings, map search, WhatsApp), Facebook Page Reels and the customer journey, viewing, agreement and commission, no office or app needed, registration and expansion to Kandy, Galle and Jaffna, the business-model finale, then the series end card with a "HOUSE RENTAL BROKERAGE" tag.
+- The website and Facebook Page brand "VeeduLink Rentals" is invented. No rent or commission amounts are shown.
