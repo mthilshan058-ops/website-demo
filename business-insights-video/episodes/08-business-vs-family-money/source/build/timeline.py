@@ -29,7 +29,7 @@ if True:
     scenes=[0, round(s1+0.15,3), round(P[0]+(b1-a1)*0.0+s1-P[0]+2.75,3), round(P[1]-0.3,3), round(P[2]-0.3,3), round(P[3]-0.3,3), round(P[5]-0.3,3), round(P[6]-0.3,3), round(P[7]-0.3,3), endc, total]
 for k in range(1,N+1):
     st,d=vo[k-1]; a0,b0=span(aud[k-1]); a0+=st; b0+=st
-    words=SEG[k].split(); wl=[len(w)+(4 if w[-1] in ',.?!:' else 1) for w in words]; cum=np.concatenate([[0],np.cumsum(wl)])/sum(wl)
+    words=SEG[k].split(' '); wl=[len(w)+(4 if w[-1] in ',.?!:' else 1) for w in words]; cum=np.concatenate([[0],np.cumsum(wl)])/sum(wl)
     wt=lambda i: a0+(b0-a0)*cum[i]
     for g in group(words): chunks.append({'a':round(wt(g[0])-0.05,3),'b':round(wt(g[-1]+1),3),'text':' '.join(words[j] for j in g),'seg':k})
     cur=[]
