@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Tamil;font-weight:400;src:url(node_modules/@fontsource/noto-sans-tamil/files/noto-sans-tamil-tamil-400-normal.woff2)}
+@font-face{font-family:Tamil;font-weight:600;src:url(node_modules/@fontsource/noto-sans-tamil/files/noto-sans-tamil-tamil-600-normal.woff2)}
+@font-face{font-family:Tamil;font-weight:700;src:url(node_modules/@fontsource/noto-sans-tamil/files/noto-sans-tamil-tamil-700-normal.woff2)}
+@font-face{font-family:Tamil;font-weight:800;src:url(node_modules/@fontsource/noto-sans-tamil/files/noto-sans-tamil-tamil-800-normal.woff2)}
+@font-face{font-family:Pop;font-weight:400;src:url(node_modules/@fontsource/poppins/files/poppins-latin-400-normal.woff2)}
+@font-face{font-family:Pop;font-weight:600;src:url(node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
+@font-face{font-family:Pop;font-weight:700;src:url(node_modules/@fontsource/poppins/files/poppins-latin-700-normal.woff2)}
+@font-face{font-family:Pop;font-weight:800;src:url(node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2)}
+html,body{margin:0;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0B192C;font-family:Pop,Tamil,sans-serif}
+svg.shot{position:absolute;left:0;top:0;width:1080px;height:1920px;display:none}
+svg text{font-family:Pop,Tamil,sans-serif}
+#grain{position:absolute;left:0;top:0;width:1080px;height:1920px;mix-blend-mode:overlay;opacity:.20}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse 75% 62% at 50% 46%,rgba(0,0,0,0) 58%,rgba(10,6,2,.42) 100%)}
+#flash{position:absolute;inset:0;background:radial-gradient(circle at 70% 30%,rgba(255,226,170,.95),rgba(255,190,110,.5) 40%,rgba(255,170,80,0) 75%);mix-blend-mode:screen;opacity:0}
+.ov{position:absolute;opacity:0}
+.en{color:#FFC94A}
+/* opening title */
+#topband{left:0;top:0;width:1080px;height:720px;background:linear-gradient(rgba(6,14,26,.78),rgba(6,14,26,.45) 55%,rgba(6,14,26,0))}
+#title{left:70px;width:940px;top:262px;text-align:center;color:#fff;font:800 50px/1.34 Pop,Tamil;text-shadow:0 4px 18px rgba(0,0,0,.6)}
+.pill{display:inline-block;background:#FFC94A;color:#0B192C;font:800 48px/1 Pop;padding:9px 22px 11px;border-radius:44px;margin:0 6px;transform:translateY(-4px);text-shadow:none}
+#tag{left:90px;top:430px;width:900px;text-align:center}
+#tag span{display:inline-block;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.55);color:#fff;font:600 28px/1 Pop,Tamil;padding:12px 22px 14px;border-radius:30px;margin:0 6px}
+#loc{left:90px;top:1180px;display:flex;align-items:center;gap:14px;background:rgba(11,25,44,.82);border:2px solid #FFC94A;border-radius:40px;padding:14px 28px 16px 18px;color:#fff;font:700 36px/1 Pop,Tamil}
+#loc small{font:600 26px/1 Tamil;color:#FFC94A;margin-left:6px}
+/* subtitles */
+#sub{left:90px;width:810px;bottom:350px;text-align:center;opacity:1}
+#sub .t{display:inline-block;background:rgba(11,25,44,.80);color:#fff;font:700 44px/1.42 Tamil,Pop;padding:14px 28px 18px;border-radius:20px;border-bottom:5px solid #FFC94A;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+#sub .who{display:block;width:max-content;margin:0 auto 10px;background:#FFC94A;color:#0B192C;font:800 28px/1 Tamil;padding:9px 20px 11px;border-radius:24px}
+#sub .t.adv{background:rgba(54,28,60,.84);border-bottom-color:#f2a7c3}
+/* info cards */
+.card{left:90px;width:900px;box-sizing:border-box;background:rgba(11,25,44,.90);border:3px solid #FFC94A;border-radius:28px;padding:24px 30px;display:flex;align-items:center;gap:26px;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.card .ic{flex:none;width:118px;height:118px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe39a,#FFC94A 55%,#d49a1d);display:flex;align-items:center;justify-content:center;color:#0B192C;font:800 36px/1 Pop}
+.card .nm{color:#fff;font:700 33px/1.25 Pop;letter-spacing:.5px}
+.card .url{color:#FFC94A;font:600 32px/1.2 Pop;margin-top:8px}
+.chip{background:rgba(11,25,44,.88);border:2px solid #FFC94A;color:#fff;font:700 32px/1 Tamil,Pop;padding:13px 22px 15px;border-radius:34px;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.chip b{color:#FFC94A}
+.ck{display:inline-flex;width:40px;height:40px;border-radius:50%;background:#2fae66;color:#fff;align-items:center;justify-content:center;font:800 26px/1 Pop;margin-right:14px;vertical-align:middle}
+#brand{left:240px;width:600px;top:250px;text-align:center;background:linear-gradient(160deg,#13294a,#0B192C);border:4px solid #FFC94A;border-radius:34px;padding:30px 20px 32px;box-shadow:0 24px 60px rgba(0,0,0,.5);box-sizing:border-box}
+#brand .mono{width:104px;height:104px;font-size:60px !important;margin:0 auto 14px;border-radius:50%;border:5px solid #FFC94A;display:flex;align-items:center;justify-content:center;color:#FFC94A;font:800 74px/1 Pop;background:radial-gradient(circle at 40% 30%,#1d3a66,#0B192C)}
+#brand .bn{color:#FFC94A;font:800 64px/1 Pop;letter-spacing:4px}
+#brand .bs{color:#fff;font:600 30px/1.3 Pop;letter-spacing:3px;margin-top:10px}
+#brand .fict{color:rgba(255,255,255,.6);font:400 24px/1.2 Tamil;margin-top:12px}
+#lesson{left:90px;width:900px;top:270px;text-align:center}
+#lesson .k{color:#fff;font:800 74px/1.05 Pop;letter-spacing:2px;text-shadow:0 6px 22px rgba(0,0,0,.55)}
+#lesson .k b{color:#FFC94A}
+#lesson .ln{width:0;height:6px;background:#FFC94A;margin:20px auto 22px;border-radius:3px}
+#flow{display:flex;justify-content:center;align-items:center;gap:12px}
+#flow .st{white-space:nowrap;background:rgba(11,25,44,.88);border:2px solid rgba(255,201,74,.9);color:#fff;font:700 31px/1 Tamil;padding:13px 18px 15px;border-radius:26px;opacity:0}
+#flow .ar{color:#FFC94A;font:800 40px/1 Pop;opacity:0}
+/* end card */
+#end{left:0;top:0;width:1080px;height:1920px;background:radial-gradient(circle at 50% 38%,#173058,#0B192C 62%,#060e1a)}
+#endtxt{left:90px;width:900px;top:250px;text-align:center}
+#endtxt .d{display:inline-block;color:rgba(255,255,255,.72);font:600 26px/1 Tamil;border:2px solid rgba(255,255,255,.3);border-radius:22px;padding:10px 20px 12px}
+#endtxt .s1{color:#fff;font:800 44px/1.3 Tamil;margin-top:26px}
+#endtxt .s2{color:#FFC94A;font:800 44px/1.3 Tamil}
+#por{left:350px;top:500px;width:380px;height:380px;border-radius:50%;box-shadow:0 0 0 10px #fff,0 0 0 20px #FFC94A,0 30px 70px rgba(0,0,0,.55);overflow:hidden}
+#por img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+#endname{left:90px;width:900px;top:935px;text-align:center}
+#endname .bi{color:#FFC94A;font:800 34px/1 Pop;letter-spacing:6px}
+#endname .gl{width:220px;height:4px;background:#FFC94A;margin:16px auto;border-radius:2px}
+#endname .nm{color:#fff;font:800 52px/1.1 Pop}
+#endname .rl{color:rgba(255,255,255,.78);font:600 30px/1.2 Pop;margin-top:10px}
+#follow{left:315px;top:1150px;width:450px;height:96px;border-radius:48px;background:#1877F2;color:#fff;font:800 40px/96px Pop;text-align:center;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+#hand{left:0;top:0;width:110px;height:110px}
+</style></head>
+<body>
+<div id="stage">
+  <svg id="defs" width="0" height="0" style="position:absolute">
+    <defs>
+      <filter id="blur4" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+      <filter id="blur8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+      <filter id="blur18" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+      <filter id="blur40" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+      <linearGradient id="shadeH" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".26"/></linearGradient>
+      <linearGradient id="shadeV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
+      <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".35" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <radialGradient id="glowW"><stop offset="0" stop-color="#fff3d6" stop-opacity=".95"/><stop offset=".4" stop-color="#ffd98a" stop-opacity=".45"/><stop offset="1" stop-color="#ffb850" stop-opacity="0"/></radialGradient>
+      <linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff4d8" stop-opacity=".55"/><stop offset="1" stop-color="#fff4d8" stop-opacity="0"/></linearGradient>
+      <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a86b3c"/><stop offset=".08" stop-color="#8a5229"/><stop offset="1" stop-color="#5e3418"/></linearGradient>
+      <linearGradient id="woodTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a774"/><stop offset="1" stop-color="#b98353"/></linearGradient>
+      <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8b98a"/><stop offset="1" stop-color="#b98f5c"/></linearGradient>
+      <pattern id="tiles" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#e9f1ec"/><rect x="1.5" y="1.5" width="57" height="57" rx="3" fill="#f6faf7"/><path d="M30 14 l6 16 -6 16 -6 -16z" fill="#9fc7bd" opacity=".55"/></pattern>
+      <pattern id="check" width="34" height="34" patternUnits="userSpaceOnUse"><rect width="34" height="34" fill="#6b4a33"/><rect width="34" height="10" fill="#8a2f2f" opacity=".7"/><rect width="10" height="34" fill="#8a2f2f" opacity=".55"/><rect y="20" width="34" height="3" fill="#e9d2a8" opacity=".5"/></pattern>
+      <pattern id="grill" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 20h40M20 0v40" stroke="#2f2f35" stroke-width="3"/><circle cx="20" cy="20" r="7" fill="none" stroke="#2f2f35" stroke-width="3"/></pattern>
+    </defs>
+  </svg>
+  <canvas id="grain" width="540" height="960"></canvas>
+  <div id="vig"></div>
+  <div id="flash"></div>
+  <div id="ui">
+    <div class="ov" id="topband"></div>
+    <div class="ov" id="title">வீட்டில் செய்த <span class="pill">Cake</span><br>கடைகளுக்குச் சென்ற கதை!</div>
+    <div class="ov" id="tag"><span>ஒரு கற்பனைக் கதை</span><span>Retail Distribution</span></div>
+    <div class="ov" id="loc"><svg width="40" height="52" viewBox="0 0 40 52"><path d="M20 2C10 2 3 9.5 3 19c0 13 17 31 17 31s17-18 17-31C37 9.5 30 2 20 2z" fill="#FFC94A"/><circle cx="20" cy="19" r="7" fill="#0B192C"/></svg>அக்கரைப்பற்று<small>கிழக்கு மாகாணம்</small></div>
+    <div class="ov card" id="cITI" style="top:262px"><div class="ic">ITI</div><div><div class="nm">INDUSTRIAL TECHNOLOGY<br>INSTITUTE (ITI)</div><div class="url">www.iti.lk</div></div></div>
+    <div class="ov card" id="cIDB" style="top:470px"><div class="ic">IDB</div><div><div class="nm">INDUSTRIAL DEVELOPMENT<br>BOARD (IDB)</div><div class="url">www.idb.gov.lk</div></div></div>
+    <div class="ov chip" id="l1"><span class="ck">1</span>உற்பத்தித் தொழில்நுட்பம்</div>
+    <div class="ov chip" id="l2"><span class="ck">2</span><b>Shelf Life Testing</b></div>
+    <div class="ov chip" id="l3"><span class="ck">3</span><b>Packaging</b></div>
+    <div class="ov chip" id="chA"><span class="ck">✓</span>தேவையான அனுமதிகள்</div>
+    <div class="ov chip" id="chB"><span class="ck">✓</span>தரப் பரிசோதனைகள்</div>
+    <div class="ov" id="brand"><div class="mono">N</div><div class="bn">NASRIN'S</div><div class="bs">HOME BAKES · AKKARAIPATTU</div><div class="fict">(கற்பனை Brand)</div></div>
+    <div class="ov chip" id="o1"><span class="ck">✓</span><b>New Order</b> · Noor Stores</div>
+    <div class="ov chip" id="o2"><span class="ck">✓</span><b>New Order</b> · Rahma Mini Mart</div>
+    <div class="ov chip" id="o3"><span class="ck">✓</span><b>New Order</b> · Salam Super Centre</div>
+    <div class="ov" id="lesson"><div class="k">RETAIL <b>DISTRIBUTION</b></div><div class="ln"></div>
+      <div id="flow"><div class="st">வீடு</div><div class="ar"><svg width="34" height="30" viewBox="0 0 34 30"><path d="M2 15h24M18 5l11 10-11 10" stroke="#FFC94A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="st">கடைகள்</div><div class="ar"><svg width="34" height="30" viewBox="0 0 34 30"><path d="M2 15h24M18 5l11 10-11 10" stroke="#FFC94A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="st">வாடிக்கையாளர்கள்</div></div></div>
+    <div class="ov" id="end"></div>
+    <div class="ov" id="endtxt"><div class="d">ஒரு கற்பனைக் கதை · கல்வி நோக்கத்திற்காக</div><div class="s1">ஒரு சிறிய கதை.</div><div class="s2">ஒரு முக்கியமான வணிகப் பாடம்.</div></div>
+    <div class="ov" id="por"><img src="assets/portrait.jpg"></div>
+    <div class="ov" id="endname"><div class="bi">BUSINESS INSIGHTS</div><div class="gl"></div><div class="nm">Mohamed Thilshan Uwais</div><div class="rl">Business Consultant</div></div>
+    <div class="ov" id="follow">+ Follow</div>
+    <svg class="ov" id="hand" viewBox="0 0 110 110"><path d="M38 12c6 0 10 4 10 10v34l4-2c6-3 12 0 13 6l1 4 4-1c6-1 11 3 11 9v2l3-1c6-1 11 4 11 10v10c0 14-11 25-25 25H54c-9 0-17-5-21-13L18 72c-3-6 1-13 8-13 3 0 6 2 8 4l-6-2V22c0-6 4-10 10-10z" fill="#fff" stroke="#0B192C" stroke-width="5" stroke-linejoin="round"/></svg>
+    <div class="ov" id="sub"></div>
+  </div>
+</div>
+<script src="js/core.js"></script>
+<script src="js/art.js"></script>
+<script src="js/people.js"></script>
+<script src="js/shots.js"></script>
+</body></html>
