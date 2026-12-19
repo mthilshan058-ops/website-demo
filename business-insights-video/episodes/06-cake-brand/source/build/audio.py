@@ -25,7 +25,7 @@ def add(buf,x,t,g=1.0,pan=0.0):
 mus=np.zeros((N,2))
 bpm=104; beat=60/bpm; bar=4*beat
 prog=[[48,52,55,60],[43,47,50,55],[45,48,52,57],[41,45,48,53]] # C G Am F
-vaT=TL["scenes"][10]  # end card (drums drop out just before it)
+vaT=TL["scenes"][13]  # end card (drums drop out just before it)
 nbars=int(T/bar)+1
 for b in range(nbars):
     t0=b*bar; ch=prog[b%4]
