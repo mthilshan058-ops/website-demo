@@ -7,3 +7,4 @@ node_modules
 build/video_final_raw.mp4
 build/video_patched.mp4
 __pycache__/
+build/render.log
