@@ -35,7 +35,21 @@ for i,(st,d) in enumerate(vo,1):
         if j<len(lev): lev[j]=np.sqrt((x[k*hop:(k+1)*hop]**2).mean())
 lev=np.clip(lev/ (np.percentile(lev[lev>0],95)+1e-9),0,1)
 for k in range(len(subs)-1): subs[k]['b']=min(subs[k]['b'],subs[k+1]['a'])
-tl={'total':total,'scenes':scenes,'vo':[{'start':round(a,3),'dur':round(d,3)} for a,d in vo],'subs':subs,'tempo':TEMPO,'vodir':VOD,'para':{str(i+1):round(a,3) for i,(a,d) in enumerate(vo)},'level':[round(float(v),3) for v in lev]}
+chunks=[]
+for c in subs:
+    ws=c['text'].split(); groups=[]; cur=[]
+    for w in ws:
+        cur.append(w)
+        if len(' '.join(cur))>=20 or (len(cur)>=3) or w[-1] in ',.?':
+            groups.append(cur); cur=[]
+    if cur:
+        if groups and len(' '.join(cur))<8: groups[-1]+=cur
+        else: groups.append(cur)
+    # keep English phrases together
+    tot=sum(len(' '.join(g))+4 for g in groups); t0=c['a']; span=c['b']-c['a']
+    for g in groups:
+        d=span*(len(' '.join(g))+4)/tot; chunks.append({'a':round(t0,3),'b':round(t0+d,3),'text':' '.join(g)}); t0+=d
+tl={'total':total,'scenes':scenes,'vo':[{'start':round(a,3),'dur':round(d,3)} for a,d in vo],'subs':subs,'chunks':chunks,'tempo':TEMPO,'vodir':VOD,'para':{str(i+1):round(a,3) for i,(a,d) in enumerate(vo)},'level':[round(float(v),3) for v in lev]}
 json.dump(tl,open(f'{S}/build/timeline.json','w'),ensure_ascii=False)
 def ts(x): h=int(x//3600); m=int(x%3600//60); s=x%60; ms=int(round((s-int(s))*1000)); return f"{h:02d}:{m:02d}:{int(s):02d},{min(ms,999):03d}"
 with open(f'{S}/build/subs.ta.srt','w') as f:
