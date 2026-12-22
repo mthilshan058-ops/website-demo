@@ -1,0 +1,20 @@
+{
+  "music": {"file": "lib/music/xceed_thru_johann.mp3", "start": 0.679, "lufs": -22, "fade_in": 0.01, "fade_out": 1.8, "duck_db": -6, "ride": [[0, 0], [20, 0], [30, -1.5], [36, -2.5], [40.397, -3.5]], "note": "86 BPM, started 0.679 s in so a beat falls on frame 0. A bed under the voice at -22 LUFS, ridden down as the track itself swells; the cuts follow the take, not the beat."},
+  "events": [
+    {"t": 4.017, "file": "lib/sfx/impact_big_3.mp3", "db": -6, "align": "peak", "duck": 0.7, "trim": [0, 1.0], "fade": 0.6, "note": "the hook's thunder, in the pause after the question: nothing sounded at its flash"},
+    {"t": 4.017, "file": "lib/sfx/sub_drop_1.mp3", "db": -11, "align": "peak", "trim": [0, 1.0], "fade": 0.45, "note": "its body, with harmonics a phone can play"},
+    {"t": 7.007, "file": "lib/sfx/whoosh_fast_3.mp3", "db": -19, "align": "peak", "note": "the camera pulls back to the whole scene, between two sentences"},
+    {"t": 15.607, "file": "lib/sfx/tension_1.mp3", "db": -24, "align": "start", "trim": [0, 3.3], "fade_in": 1.5, "fade": 0.5, "note": "a low hum while the sound closes in"},
+    {"t": 19.047, "file": "lib/sfx/impact_big_3.mp3", "db": -4, "align": "peak", "duck": true, "trim": [0, 1.4], "fade": 0.9, "note": "THE THUNDER reaches you, 9.00 s after its flash, in the silent shot"},
+    {"t": 19.047, "file": "lib/sfx/sub_drop_1.mp3", "db": -7, "align": "peak", "trim": [0, 1.3], "fade": 0.5, "note": "its body"},
+    {"t": 19.047, "file": "lib/sfx/impact_big_1.mp3", "db": -9, "align": "peak", "trim": [0, 1.3], "fade": 0.9, "note": "its depth, for full-range speakers"},
+    {"t": 23.997, "file": "lib/sfx/whoosh_fast_2.mp3", "db": -18, "align": "peak", "note": "the figure is thrown up, cut to you, between two sentences"},
+    {"t": 28.047, "file": "lib/sfx/tick_2.mp3", "db": -9, "align": "peak", "pan": 0.35, "note": "one (under the voice, on purpose: the count is the point)"},
+    {"t": 29.047, "file": "lib/sfx/tick_2.mp3", "db": -9, "align": "peak", "pan": 0.35, "note": "two"},
+    {"t": 30.052, "file": "lib/sfx/impact_big_3.mp3", "db": -4, "align": "peak", "duck": 0.8, "trim": [0, 1.1], "fade": 0.7, "note": "three: the thunder, 3.00 s after its flash, on the cut to the silent shot"},
+    {"t": 30.052, "file": "lib/sfx/sub_drop_1.mp3", "db": -8, "align": "peak", "trim": [0, 1.05], "fade": 0.45, "note": "its body"},
+    {"t": 35.487, "file": "lib/sfx/impact_big_3.mp3", "db": -3, "align": "peak", "duck": 0.6, "trim": [0, 0.6], "fade": 0.4, "note": "the near strike's thunder, 1.00 s after its flash, short, under the voice"},
+    {"t": 37.677, "file": "lib/sfx/whoosh_fast_3.mp3", "db": -19, "align": "peak", "note": "the recap rises"},
+    {"t": 37.997, "file": "lib/sfx/impact_big_3.mp3", "db": -6, "align": "peak", "duck": 0.8, "trim": [0, 1.6], "fade": 1.1, "note": "the poster line"}
+  ]
+}

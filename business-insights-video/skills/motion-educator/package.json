@@ -1,0 +1,43 @@
+{
+  "name": "motion-educator",
+  "private": true,
+  "type": "module",
+  "description": "A skill and a film engine for educational motion videos: storyboard first, then a film drawn frame by frame.",
+  "scripts": {
+    "doctor": "node kit/tools/doctor.mjs",
+    "new": "node kit/tools/new.mjs",
+    "storyboard": "node kit/tools/storyboard.mjs",
+    "voice": "node kit/audio/voice.mjs",
+    "render": "node kit/tools/render.mjs",
+    "make": "node kit/tools/make.mjs",
+    "check": "node kit/tools/check.mjs",
+    "test": "node kit/tools/test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.0",
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource-variable/fredoka": "^5.3.0",
+    "@fontsource-variable/inter": "^5.1.0",
+    "@fontsource-variable/jetbrains-mono": "^5.1.0",
+    "@fontsource-variable/manrope": "^5.3.0",
+    "@fontsource-variable/nunito": "^5.3.0",
+    "@fontsource-variable/sora": "^5.1.0",
+    "@fontsource-variable/space-grotesk": "^5.3.0",
+    "@fontsource/bangers": "^5.3.0",
+    "@fontsource/cabin-sketch": "^5.3.0",
+    "@fontsource/caveat-brush": "^5.3.0",
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/instrument-serif": "^5.1.0",
+    "@fontsource/kalam": "^5.3.0",
+    "@fontsource/patrick-hand": "^5.3.0",
+    "@fontsource/press-start-2p": "^5.3.0",
+    "@fontsource/share-tech-mono": "^5.3.0",
+    "@gltf-transform/core": "^4.5.1",
+    "gsap": "^3.12.5",
+    "three": "0.170.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
