@@ -1,0 +1,37 @@
+{
+ "coconut": {
+  "url": "https://commons.wikimedia.org/wiki/File:Coconut_Balls_(Bolitas_de_Coco)_(25620769593).jpg",
+  "license": "CC BY 2.0",
+  "author": "Stephanie Clifford"
+ },
+ "chocchip": {
+  "url": "https://commons.wikimedia.org/wiki/File:13_chocolate_chip_cookies_in_detail.jpg",
+  "license": "CC BY 2.0",
+  "author": "Jason Lam"
+ },
+ "butter": {
+  "url": "https://commons.wikimedia.org/wiki/File:Danish_butter_cookies_in_container_with_wrappers,_December_2009.jpg",
+  "license": "CC BY 2.0",
+  "author": "Constantin Barbu"
+ },
+ "peanut": {
+  "url": "https://commons.wikimedia.org/wiki/File:2018.12.30_Low_Carbohydrate_Cookies,_Rehoboth_Beach_DE,_USA_09394_(39822587633).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Ted Eytan"
+ },
+ "almond": {
+  "url": "https://commons.wikimedia.org/wiki/File:Almond_Biscuit_Bakery.JPG",
+  "license": "CC BY-SA 4.0",
+  "author": "Triv.rao"
+ },
+ "oatmeal": {
+  "url": "https://commons.wikimedia.org/wiki/File:091223_galletas_de_avena.JPG",
+  "license": "CC BY 3.0",
+  "author": "Luisfi"
+ },
+ "doublechoc": {
+  "url": "https://commons.wikimedia.org/wiki/File:109_365_-_Double_Choc_Chip_Cookies_(6343791094).jpg",
+  "license": "CC BY 2.0",
+  "author": "Kelly Hunter"
+ }
+}
